@@ -19,7 +19,7 @@ Here's alist of Pros and Cons that will help you to decide if this if what you a
 * Hardware scroll
 * Max 800x480 support
 
-## CONST
+## CONS
 * Communication can be slow! remember that it's hardware accellerated so this doesn't mean slow display.
 * Image loading slow. Can be fast with external SPI flash but still not tried.
 * Not suitbable for frame buffering, forget using it for video.
