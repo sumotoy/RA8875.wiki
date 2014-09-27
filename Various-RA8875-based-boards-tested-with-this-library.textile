@@ -8,8 +8,17 @@ It's a bit too much expensive... that's my troughts.
 
 ***
 
-"EastRising 5" resistive touch":http://www.buydisplay.com/default/tft-5-inch-lcd-display-module-w-controller-board-serial-i2c-ra8875
+"EastRising 5" resistive/capacitive touch":http://www.buydisplay.com/default/tft-5-inch-lcd-display-module-w-controller-board-serial-i2c-ra8875
 !https://github.com/sumotoy/RA8875/blob/master/documentation/board.JPG(EastRising5)!
 This board it's pretty complete, have the tft, matrix keyscan accessible, sd card, external ROM FONT and Flash ROM support (optional), all communication protocols (but remember to specify wich one you want when you buy otherwise you will need to solder and desolder some tiny smd resistor!). If you buy the external font rom, it will be installed by manifacturer but if you get the Flash ROM for images it prolly arrive separated, do not install because you need to program it with your images before solder to the board!
 Also you can choose supply from 3v3 to 5v but logic levels always remain at 3V3!!! To connect to arduino uno et similar you will need a simply level converter.
-A very good board and very cheap...
+Another similar board with bigger display exists:
+"800x480 version":http://www.buydisplay.com/default/5-inch-tft-lcd-module-800x480-display-w-controller-i2c-serial-spi
+When you buy one of those board you'll need to choose the configuration so I give you some useful infos:
+
+ * If you choose a 800x480 remember that you cannot use layers at 65K color!
+ * Capacitive or Resistive touch? Well, depends of what you want to do! For simple buttons I will go for Resistive since you will not need I2C, it uses less resources (support incorporated in the library). For applications like painting you will prolly prefere Capacitive but you'll need an external library and use I2C.
+ * Optional Font ROM? These rom are mainly specialized mainly for chinese/similar languages and need special support in library since some of them are 2 bytes or look at table based but I found useful for using the BOLD ASCII characters, they have different look.
+ * Flash Memory chip? I will get it, it's already supported by library. Unfortunatly you will need to program it before solder in the board. If you are not a champion in SMD soldering, forget it and use the useful SD card, slow but I'm study a way to speedup loading process.
+
+Very good boards and very cheap...
