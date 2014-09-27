@@ -1,0 +1,5 @@
+"Adafruit RA8875 Driver Board for 40-pin TFT Touch Displays":http://www.adafruit.com/products/1590
+!http://www.adafruit.com/images/970x728/1590-08.jpg(adafruit)!
+This board doesn't have any TFT, you should provide yourself. It's a simple board with RA8875 and a level converter with other some accessory component, it has the resistive touch-screen connectors but it works only in SPI, doesn't have Ext FONT ROM support, Flash Ram and matrix ext keyboard. It should support tft from 320x240 to 800x480.
+This board use GPXIO 1 to turn on the backlight power supply so the library have the support for that.
+
