@@ -4,7 +4,7 @@ This board doesn't have any TFT, you should provide yourself. It's a simple boar
 It should support tft from 320x240 to 800x480.
 This board use GPXIO 1 to turn on the backlight power supply so the library have the support for that.
 It can work with 3V3 to 5V logic since it has onboard level converter
-It's a bit too much expensive... that's my troughts.
+A little bit overpriced to me, also have a tft hanging around, connected with a supertiny zif connector it's not the beast deal.
 
 ***
 
