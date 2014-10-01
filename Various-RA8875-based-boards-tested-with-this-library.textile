@@ -27,7 +27,7 @@ Very good boards and very cheap...
 ***
 
 "WaveShare 7" resistive/capacitive touch":http://www.wvshare.com/product/7inch-Resistive-Touch-LCD-C.htm
-!http://www.wvshare.com/img/preview/7inch-Resistive-Touch-LCD-C.jpg(WaveShare7)!
+!http://www.wvshare.com/img/preview/7inch-Resistive-Touch-LCD-C_l.jpg(WaveShare7)!
 
 This board looks similar to the EastRising one but no Font Chip or SPI Flash mounted, btw there's pads for soldering but I'm not sure if are connected. By a quick look to schematics the circuit looks pretty same
 the RAiO datasheet one so basically 16/8 bit or Serial interface, only 3V3 level and supply.
