@@ -22,3 +22,15 @@ When you buy one of those board you'll need to choose the configuration so I giv
  * Flash Memory chip? I will get it, it's already supported by library. Unfortunatly you will need to program it before solder in the board. If you are not a champion in SMD soldering, forget it and use the useful SD card, slow but I'm study a way to speedup loading process.
 
 Very good boards and very cheap...
+
+
+***
+
+"WaveShare 7" resistive/capacitive touch":http://www.wvshare.com/product/7inch-Resistive-Touch-LCD-C.htm
+!http://www.wvshare.com/img/preview/7inch-Resistive-Touch-LCD-C.jpg(WaveShare7)!
+
+This board looks similar to the EastRising one but no Font Chip or SPI Flash mounted, btw there's pads for soldering but I'm not sure if are connected. By a quick look to schematics the circuit looks pretty same
+the RAiO datasheet one so basically 16/8 bit or Serial interface, only 3V3 level and supply.
+I never tested but should be working. Don't forget that 7" cannot use layers feature!!!
+A capacitive touch version also exists, if you plan to use it remember to remove comment to USE_EXTERNALTOUCH
+in library and provide one compatible.
