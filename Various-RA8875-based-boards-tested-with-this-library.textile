@@ -8,8 +8,9 @@ A little bit overpriced to me, also have a tft hanging around, connected with a 
 
 ***
 
-"EastRising 5" resistive/capacitive touch":http://www.buydisplay.com/default/tft-5-inch-lcd-display-module-w-controller-board-serial-i2c-ra8875
+"EastRising 5'' resistive/capacitive touch":http://www.buydisplay.com/default/tft-5-inch-lcd-display-module-w-controller-board-serial-i2c-ra8875
 !https://github.com/sumotoy/RA8875/blob/master/documentation/board.JPG(EastRising5)!
+Selled by "BuyDisplay":http://www.buydisplay.com
 This board it's pretty complete, have the tft, matrix keyscan accessible, sd card, external ROM FONT and Flash ROM support (optional), all communication protocols (but remember to specify wich one you want when you buy otherwise you will need to solder and desolder some tiny smd resistor!). If you buy the external font rom, it will be installed by manifacturer but if you get the Flash ROM for images it prolly arrive separated, do not install because you need to program it with your images before solder to the board!
 Also you can choose supply from 3v3 to 5v but logic levels always remain at 3V3!!! To connect to arduino uno et similar you will need a simply level converter.
 Another similar board with bigger display exists:
