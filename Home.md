@@ -25,5 +25,7 @@ Here's alist of Pros and Cons that will help you to decide if this if what you a
 * Not suitbable for frame buffering, forget using it for video.
 * Clumsy flash SPI access, you need to program the optional chip before solder!
 * At 800x480, 65K color no Layer support.
+* Faster with 8/16 bit instead SPI? Don't expect too much!
+* Hardware Accellerated --> A lot of commands!
 
 In conclusion, this is a phenomenal chip for build interfaces even on slow MCU and relative big TFT, not possible with other solutions!
