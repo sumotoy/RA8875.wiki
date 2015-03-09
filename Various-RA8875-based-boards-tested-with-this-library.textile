@@ -5,6 +5,7 @@ It should support tft from 320x240 to 800x480.
 This board use GPXIO 1 to turn on the backlight power supply so the library have the support for that.
 It can work with 3V3 to 5V logic since it has onboard level converter
 A little bit overpriced to me, also have a tft hanging around, connected with a supertiny zif connector it's not the beast deal.
+I don't know if they have upgraded the board with a 74HC125, if not this board it's affected by MISO not-tristate well know problem.
 
 ***
 
@@ -23,6 +24,7 @@ When you buy one of those board you'll need to choose the configuration so I giv
  * Flash Memory chip? I will get it, it's already supported by library. Unfortunatly you will need to program it before solder in the board. If you are not a champion in SMD soldering, forget it and use the useful SD card, slow but I'm study a way to speedup loading process.
 
 Very good boards and very cheap...
+Even this board lack of the 74hc125 for MISO and I just discovered a small problem on SCLK that create problems with other SPI devices. To solve you need another port of a 74HC125 to isolate SCLK (read library readme).
 
 
 ***
@@ -35,3 +37,4 @@ the RAiO datasheet one so basically 16/8 bit or Serial interface, only 3V3 level
 I never tested but should be working. Don't forget that 7" cannot use layers feature!!!
 A capacitive touch version also exists, if you plan to use it remember to remove comment to USE_EXTERNALTOUCH
 in library and provide one compatible.
+I don't have any info about hardware but even this board should suffer the MISO non-tristate problem.
