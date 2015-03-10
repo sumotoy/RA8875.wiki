@@ -1,4 +1,4 @@
-Buydisplay offer to send the display already configured for use with SPI but if you need to do yourself here's.
+Buydisplay offer to send the display already configured for use with SPI but if you need to do yourself here's. (this for 480x272 but should be almost the same for others)
 
 ***
 
