@@ -28,33 +28,42 @@ Adafruit choose to use the RA8875 GPIO1 (2 port, but just one used) for generate
 
 Start by including libraries:
 
+```
 #include <SPI.h>
 #include <RA8875.h>
+```
 
 Now define pin used:
 
+```
 #define RA8875_INT 3//any pin
 #define RA8875_CS  2//restriction for Teensy3 and CS
 #define RA8875_RST 7//any pin
-
+```
 Now instance:
 
+```
 RA8875 tft = RA8875(RA8875_CS,RA8875_RST);
 //can be optionally RA8875 tft = RA8875(RA8875_CS,RA8875_RST,true,true);
 //if you have a Teensy3 and need to use alternative SCK and MOSI outs
+```
 
 Now the setup:
 
+```
 void setup() {
   tft.begin(Adafruit_480x272);//or Adafruit_640x480 or Adafruit_800x480
 
 
   //bla bla
 }
+```
 
 then your loop:
 
+```
 void loop(){
 }
+```
 
 The begin will automatically setup SPI as needs, initialize display and set is black.
