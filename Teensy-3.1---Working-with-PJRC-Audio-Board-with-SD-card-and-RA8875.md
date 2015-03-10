@@ -6,35 +6,35 @@ Now, audio board uses a lot of pin from Teensy, expecially the standard SPI pins
 Unfortunatly not all SPI drived library are able to accept alternative SCLK and MOSI (for example SdFat from Bill Greyman actually not unless you choose to use software SPI) and it's high raccomand that library it's SPI transaction compatible.
 
 We start to include the libraries needed:
-
+```
 #include <Audio.h>
 #include <Wire.h>
 #include <SPI.h>
 #include <SD.h>
 #include <RA8875.h>
-
+```
 Then we define the pins we want to use:
-
+```
 #define RA_CS      2  //RA8875 CS pin
 #define RA_INT     3  //RA8875 INT pin for resistive Touch screen (if used)
 #define SD_CS      10 //The hardware connected CS pin for SD card (if used)
 #define MEM_CS     6  //The hardware connected CS pin for optional SPI Flash chip (if used)
-
+```
 Now we need to instantiate the RA8875 library:
-
+```
 RA8875 tft = RA8875(RA_CS,255,true,true);//Huh? Yes, it's a special command that force RA8875 library to use alternative SCLK and MOSI pins!
-
+```
 Create some audio components:
-
+```
 AudioInputI2S              audioInput;         // audio shield: mic or line-in
 AudioSynthWaveformSine     sinewave;
 AudioAnalyzeFFT1024        myFFT;
 AudioOutputI2S             audioOutput;        // audio shield: headphones & line-out
 AudioControlSGTL5000       audioShield;
 //this depends of what you want to do so it's just an example
-
+```
 And now the setup:
-
+```
 void setup() {
   Serial.begin(9600);
 //while (!Serial) ;
@@ -61,14 +61,14 @@ void setup() {
   
   //more audio stuff here....
 }
-
+```
 
 Then you will set something in loop:
-
+```
 void loop(){
 //bla bla...
 }
-
+```
 Here's all!
 
 
