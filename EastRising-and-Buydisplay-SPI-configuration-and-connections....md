@@ -25,6 +25,26 @@ Buydisplay offer to send the display already configured for use with SPI but if 
 
 **Resistor settings:**
 
-In standard card you will find 3 x 0Ohm resistors (jumpers) in R1,R2 and R3. To use SPI you will need to replace all 3 resistors with 3 x 4K7 (accordly datasheet). This is quite trick since space it's really small and you will need a tiny solder and if you have shacking hands forget it. I don't have 3 SMD resistors so I managed to use 3 small 4K7 passtrough hole resistors (picture pretty soon).
+In standard card you will find 3 x 0Ohm resistors (jumpers) in R1,R2 and R3. To use SPI you will need to replace all 3 resistors with 3 x 10K (accordly datasheet). This is quite trick since space it's really small and you will need a tiny solder and if you have shacking hands forget it. I don't have 3 SMD resistors so I managed to use 3 small 10K passtrough hole resistors (picture pretty soon).
 
-The resistor from R4 to R8 should be mounted if you will plan to use the keyboard matrix feature of the RA8875.
+The resistor from R4 to R8 should be mounted if you will plan to use the keyboard matrix feature of the RA8875 (100K).
+
+**Connections:**
+
+Once you have setup for SPI you can finally connect it.
+For SPI you will need to populate connector **JP1**  but if you plan to use internal resistive touch screen you will need at list a pin from connector **JP2** as well!
+
+**JP1**
+
+* 1:  GND
+* 2:  GND
+* 3:  +5V or 3V3 (check JP8!)
+* 4:  +5V or 3V3 (check JP8!)
+* 5:  CS
+* 6:  MISO
+* 7:  MOSI
+* 8:  SCLK
+
+**JP2**
+
+* 10: INT pin (detect when touch screen has been touched!)
