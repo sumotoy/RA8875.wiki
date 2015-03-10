@@ -6,7 +6,8 @@ Adafruit choose to use the RA8875 GPIO1 (2 port, but just one used) for generate
 + Adafruit_640x480
 + Adafruit_800x480
 
-As almost all RA8875 design even this one have the MISO non-tristate hardware bug (at list at the time I'm writing this) but I'm not sure it has also the pulldown SCLK bug I discovered recently since the 4050 buffer can unintentionally have fixed it, to check, connect an SD card holder, if you are not able to read the card you have the SCLK bug as well so you will need the complete SPI fix circuit described in this wiki!
+As almost all RA8875 design even this one have the MISO non-tristate hardware bug (at list at the time I'm writing this) but I'm not sure it has also the pulldown SCLK bug I discovered recently since the 4050 buffer can unintentionally have fixed it, to check, connect an SD card holder, if you are not able to read the card you have the SCLK bug as well so you will need the complete SPI fix circuit described in this wiki!<br>
+I always admire Adafruit stuff, well made, but this it's not my preferred design, it cost a fortune since you need to add a display and you need a lot of extra connections for Touch, also the lack of optional stuff like SPI Flash chip and Matrix keyboard plus the complicated wiring caused by all those wires for me it's a big no no no. For the same cost of this board you can have a complete display from ebay with all the extra feautures as well, maybe not same quality but for DIY who cares?
 
 **Connections:**
 
