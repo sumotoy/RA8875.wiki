@@ -11,7 +11,7 @@ Buydisplay offer to send the display already configured for use with SPI but if 
 * J5:  closed
 * J6:  closed
 * J7:  open
-* J8:  closed (5V)
+* J8:  closed (3V3, leave OPEN for 5V!)
 * J9:  open
 * J10: closed
 * J11: open
@@ -38,8 +38,8 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 
 * 1:  GND
 * 2:  GND
-* 3:  +5V or 3V3 (check JP8!)
-* 4:  +5V or 3V3 (check JP8!)
+* 3:  +5V or 3V3 (check JP8! open=5V, closed=3V3)
+* 4:  +5V or 3V3 (check JP8! open=5V, closed=3V3)
 * 5:  CS
 * 6:  MISO
 * 7:  MOSI
