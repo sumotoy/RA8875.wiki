@@ -32,7 +32,7 @@ Unfortunatly not all SPI drived library are able to accept alternative SCLK and 
 ```
 **Now we need to instantiate the RA8875 library:**
 ```
-RA8875 tft = RA8875(RA_CS,255,true,true);//Huh? Yes, it's a special command that force RA8875 library to use alternative SCLK and MOSI pins!
+RA8875 tft = RA8875(RA_CS);//from 0.69 I do not use the special init for the aternative SPI pins
 ```
 **Create some audio components:**
 ```
