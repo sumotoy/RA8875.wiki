@@ -10,7 +10,6 @@ We first need to include libraries:
 ### 2) define the pin you want to use (not necessary but good practice)
 
 ```
-#define RA8875_INT 3 //any pin
 #define RA8875_CS 2 // see below
 #define RA8875_RST //any pin or don't use
 ```
