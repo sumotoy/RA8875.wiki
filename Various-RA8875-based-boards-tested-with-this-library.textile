@@ -24,7 +24,7 @@ When you buy one of those board you'll need to choose the configuration so I giv
  * Flash Memory chip? I will get it, it's already supported by library. Unfortunatly you will need to program it before solder in the board. If you are not a champion in SMD soldering, forget it and use the useful SD card, slow but I'm study a way to speedup loading process.
 
 Very good boards and very cheap...
-Even this board lack of the 74hc125 for MISO <s>and I just discovered a small problem on SCLK that create problems with other SPI devices. To solve you need another port of a 74HC125 to isolate SCLK (read library readme).</s> This board have a serious problem in the SPI lines that are all pullups by resistors, also 2 condenser distort waveforms and can cause problems at high speed, there's a workaround (check Eastrising configuration in Wiki) but you need to desolder 3 resistors and 2 condensers, not a big deal to do that but check if you are able to do that!
+Even this board lack of the 74hc125 for MISO <s>and I just discovered a small problem on SCLK that create problems with other SPI devices. To solve you need another port of a 74HC125 to isolate SCLK (read library readme).</s> This board have a serious problem in the SPI lines that are all pullups by resistors, also 2 condenser distort waveforms and can cause problems at high speed and limit compatibility with other SPI devices, there's a workaround (check Eastrising configuration in Wiki) but you need to desolder 3 resistors and 2 condensers, not a big deal to do that but check if you are able to do that!
 
 
 ***
