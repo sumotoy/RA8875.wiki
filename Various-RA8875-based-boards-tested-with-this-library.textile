@@ -5,7 +5,7 @@ It should support tft from 320x240 to 800x480.
 This board use GPXIO 1 to turn on the backlight power supply so the library have the support for that.
 It can work with 3V3 to 5V logic since it has onboard level converter
 A little bit overpriced to me, also have a tft hanging around, connected with a supertiny zif connector it's not the beast deal.
-I don't know if they have upgraded the board with a 74HC125, if not this board it's affected by MISO not-tristate well know problem.
+I don't know if they have upgraded the board with a 74HC125, if not this board it's affected by MISO not-tristate well know problem, for sure it doesn't have the pullup problems of the Eastrising one on the other SPI pins!
 
 ***
 
