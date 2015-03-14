@@ -1,6 +1,6 @@
 ## Minimal setup
 
-### 1) Include libraries:
+## 1) Include libraries:
 We first need to include libraries:
 ```
 #include <SPI.h>
