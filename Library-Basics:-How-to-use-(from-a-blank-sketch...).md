@@ -1,6 +1,6 @@
-## Minimal setup
+# Minimal setup
 
-## 1) Include libraries:
+### 1) Include libraries:
 We first need to include libraries:
 ```
 #include <SPI.h>
@@ -28,7 +28,7 @@ or
 RA8875 tft = RA8875(RA8875_CS,RA8875_RST);
 ```
 
-4) Setup!
+### 4) Setup!
 
 ```
 void setup() {
