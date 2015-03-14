@@ -1,19 +1,20 @@
 **You will need:**
 
 -  Teensy 3.1
--  RA8875 drived display in SPI mode
+-  RA8875 drived display configured in SPI mode
 -  PJRC Audio Board https://www.pjrc.com/store/teensy3_audio.html
--  10K resistor (for the SPI fix board)
--  100nF polyester capacitor (for the SPI fix board)
--  74HC125 (for the SPI fix board)
--  probably an external 5v source for drive the display since it use quyte a lot current.
+-  10K resistor (for the SPI devices compatibility board, see wiki)
+-  100nF polyester capacitor (for the SPI devices compatibility board, see wiki)
+-  74HC125 (for the SPI devices compatibility board, see wiki)
+-  If you have the EASTRISING display you will need to get rid of the pullup resistors and condensers on the SPI lines that interfere with other SPI devices (no external workaround it's possible, sorry), see wiki.
+-  probably an external 5v source for drive the display since it use quite a lot current.
 
 I've succesfully connected a BuyDisplay 480x272 with a Teensy 3.1 and the Audio Board from PJRC and get everithing working.
-First you will need to fix all the SPI issue of the RA8875 chip:
+First you will need to **fix all the SPI compatibility issues** of the RA8875 chip:
 https://github.com/sumotoy/RA8875/wiki/Fix-compatibility-with-other-SPI-devices
 
 Now, audio board uses a lot of pin from Teensy, expecially the standard SPI pins so you will need to setup the alternative SCLK and MOSI pins.
-Unfortunatly not all SPI drived library are able to accept alternative SCLK and MOSI (for example SdFat from Bill Greyman actually not unless you choose to use software SPI) and it's high raccomand that library it's SPI transaction compatible.
+Unfortunatly not all SPI drived library are able to accept alternative SCLK and MOSI (for example SdFat from Bill Greyman actually NOT unless you choose to use software SPI) and it's high raccomand that library it's _SPI transaction compatible_.
 
 **We start to include the libraries needed:**
 ```
