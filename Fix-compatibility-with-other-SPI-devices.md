@@ -1,5 +1,6 @@
 RA8875 has a well know bug in the MISO output, it should remain high impedance after chip sent data but it doesn't so will interfere with other SPI devices. To fix this you'll need to force high-impedance the MISO out when inactive and to do that you will need an external circuit.
-Follow the schematics to solve both issue, you will need just a 74HC125, a 10K resistor and a polyester condenser.
+Follow the schematics to solve both issue, you will need just a 74HC125, a 10K resistor and a polyester condenser.<br>
+If you avoid this fix you will not able to work with multiple SPI devices on the same bus! You may have SD inited but RA8875, the opposite or both not working! But if you want only the display connected to the SPI buf you can ignore this fix.<br>
 
 ![SPI fix](https://github.com/sumotoy/RA8875/blob/master/documentation/fixBuydisplayOk.jpg)
 
