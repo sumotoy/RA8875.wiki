@@ -56,6 +56,17 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 
 * 10: INT pin (detect when touch screen has been touched!)
 
+**JP4**
+
+* 1:  -NC-
+* 2:  CS
+* 3:  MOSI
+* 4:  SCLK
+* 5:  GROUND
+* 6:  MISO
+* 7:  -NC-
+* 8:  Card Detection (optional)
+
 **Other**
 
 This display have the reset circuit incorporated so DO NOT CONNECT any wire to it! Datasheet it's confused but after some email excahnge with factory they raccomand to leave this pin unpopolated since driving low/high cand give unpredictable results.
