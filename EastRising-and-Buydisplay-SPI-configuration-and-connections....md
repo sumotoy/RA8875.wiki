@@ -55,7 +55,7 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 **JP2**
 
 * 10: INT pin (detect when touch screen has been touched!, apply only for resistive touch displays)
-* 11: RESET (There's an internal reset circuit so I will leave this unconnected)
+* 11: RESET <s>(There's an internal reset circuit so I will leave this unconnected)</s> It's optional, you can use or not...
 
 **JP4**
 
