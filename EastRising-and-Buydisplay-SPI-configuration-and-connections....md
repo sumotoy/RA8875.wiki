@@ -36,6 +36,8 @@ The resistor from R4 to R8 should be mounted if you will plan to use the keyboar
 
 **Connections:**
 
+![wiring](https://github.com/sumotoy/RA8875/blob/master/documentation/eastrising_connections.png)
+
 Once you have setup for SPI you can finally connect it.
 For SPI you will need to populate connector **JP1**  but if you plan to use internal resistive touch screen you will need at list a pin from connector **JP2** as well!
 
