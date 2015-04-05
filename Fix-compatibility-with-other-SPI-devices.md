@@ -3,6 +3,7 @@ Apart the MISO bug discovered by Paul Stoffregen, this display uses SPImode3 so 
 
 ![SPI fix](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem.png)
 
+**Connecting a SD holder...**<br><br>
 **I do NOT raccomand** use the Eastrising SD holder, the cable are too long!
 Instead you can build yourself an SD holder like this one:
 https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149
