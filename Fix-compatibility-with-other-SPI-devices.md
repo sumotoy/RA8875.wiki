@@ -1,4 +1,4 @@
-**A solution for Teensy 3, Teensy 3.1 and Teensy LC**<br>
+**A solution for Teensy 3, Teensy 3.1 and Teensy LC (and probably DUE)**<br>
 Apart the MISO bug discovered by Paul Stoffregen, this display uses SPImode3 so the SCLK and MOSI are HIGH during work cycle. The RA8875 MISO signal it's weak and not tolerate long cables so to isolate the display from other SPI devices on the same line a circuit below it's needed. The Condenser it's a polyester and can be between 0.1uF to 0.68uF, any voltage, it's used just for decoupling. The 74HC125 it's a driver/buffer and all the display SPI lines can flow to the RA8875 only when display CS it's LOW, when high all lines goes high impedance but CS remain HIGH so the display input are disabled<br>
 
 ![SPI fix](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem.png)
@@ -11,4 +11,8 @@ and place VERY NEAR your Teensy so you can use high speed SPI without interferen
 I have also noticed that SCLK out of pin 13 of Teensy it's little weak (probably due led) so you can use another port of the buffer (with enable connected to ground) to increase the signal strenght as below.<br>
 
 
-![SPI fixV2](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem2.png)
+![SPI fixV2](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem2.png)<br>
+
+**Solution for 8bit arduinos...**<br><br>
+Probably you will not need any of those circuits for your UNO but a simple level-converter (like 4050).<br>
+UNO and other 8 bit processors works at 5v and SPI it's far slower than 32 bit micro, this in combination with the level converter will probably fix the problem.
