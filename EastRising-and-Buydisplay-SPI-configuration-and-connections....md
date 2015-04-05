@@ -70,4 +70,4 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 
 **Other**
 
-This display have the reset circuit incorporated so DO NOT CONNECT any wire to it! Datasheet it's confused but after some email excahnge with factory they raccomand to leave this pin unpopolated since driving low/high cand give unpredictable results.
+This display have the reset circuit incorporated so use of this pin it's optional, in that case leave unconnected.
