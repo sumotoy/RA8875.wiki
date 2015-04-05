@@ -11,7 +11,8 @@
 
 I've succesfully connected a BuyDisplay 480x272 with a Teensy 3.1 and the Audio Board from PJRC and get everithing working.
 First you will need to **fix all the SPI compatibility issues** of the RA8875 chip:
-https://github.com/sumotoy/RA8875/wiki/Fix-compatibility-with-other-SPI-devices
+https://github.com/sumotoy/RA8875/wiki/Fix-compatibility-with-other-SPI-devices<br>
+<u>Note that a better SPI fix solution it's in develop in these days! So better wait...</u><br>
 
 Now, audio board uses a lot of pin from Teensy, expecially the standard SPI pins so you will need to setup the alternative SCLK and MOSI pins.
 Unfortunatly not all SPI drived library are able to accept alternative SCLK and MOSI (for example SdFat from Bill Greyman actually NOT unless you choose to use software SPI) and it's high raccomand that library it's _SPI transaction compatible_.
