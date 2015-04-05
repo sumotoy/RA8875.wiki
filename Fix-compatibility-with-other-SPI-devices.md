@@ -4,9 +4,9 @@ Apart the MISO bug discovered by Paul Stoffregen, this display uses SPImode3 so 
 ![SPI fix](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem.png)
 
 **Connecting a SD holder...**<br><br>
-**I do NOT raccomand** use the Eastrising SD holder, the cable are too long!
-Instead you can build yourself an SD holder like this one:
-https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149
+**I do NOT raccomand** use the Eastrising SD holder, the cable are too long! I will also DO NOT RACCOMAND to use most chinese cheap SD holder on Ebay, they use a level converter chip and resistors that force you to use the SD card at low speed or they simply interfere with TFT signals.<br>
+Instead you can build yourself an SD holder like this one:<br>
+https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149<br>
 and place VERY NEAR your Teensy so you can use high speed SPI without interferences.
 I have also noticed that SCLK out of pin 13 of Teensy it's little weak (probably due led) so you can use another port of the buffer (with enable connected to ground) to increase the signal strenght as below.<br>
 
