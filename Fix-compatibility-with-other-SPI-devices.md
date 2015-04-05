@@ -10,4 +10,4 @@ and place VERY NEAR your Teensy so you can use high speed SPI without interferen
 I have also noticed that SCLK out of pin 13 of Teensy it's little weak (probably due led) so you can use another port of the buffer (with enable connected to ground) to increase the signal strenght as below.<br>
 
 
-![SPI fix](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem2.png)
+![SPI fixV2](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem2.png)
