@@ -9,6 +9,7 @@ Instead you can build yourself an SD holder like this one:<br>
 https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149<br>
 and place VERY NEAR your Teensy so you can use high speed SPI without interferences, believe me, it's simple but really effective and far better than most SD holder I've seen around!<br>
 I have also noticed that SCLK out of pin 13 of Teensy it's little weak (probably due led) so you can use another port of the buffer (with enable connected to ground) to increase the signal strenght as below.<br>
+Btw if you connect the SD holder VERY NEAR Teensy you will not need this extra port so you can connect directly SCLK pin 13 o Teensy to SCLK of the SD card.<br>
 
 
 ![SPI fixV2](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem2.png)<br>
