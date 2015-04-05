@@ -26,6 +26,6 @@ Here's alist of Pros and Cons that will help you to decide if this if what you a
 * Faster with 8/16 bit instead SPI? Don't expect too much!
 * Hardware Accellerated --> A lot of commands!
 * No image-buffer support (at list I cannot find one), it uses chip internal image-buffer and write at pixel level big screen it's extremely slow so not usable for frame buffering or video, loading images from SD card, etc.
-* There's some compatibility problems in SPI that force use of external circuit to solve.
+* Works in SPImode3 so it's prone to create problems with other SPI devices non SPImode3 on the same line.
 
-In conclusion, this is a phenomenal chip for build interfaces even on slow MCU and relative big TFT, not possible with other solutions!
+In conclusion, this is an amazing chip for build interfaces even on slow MCU and relative big TFT, not possible with other solutions! Too bad that RAiO never fixed some hardware problems and added a way to use it as frame-buffer, if so it can be the absolute dominator!
