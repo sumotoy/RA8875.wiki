@@ -29,8 +29,8 @@ If you want proceed, look at **resistor settings**<br>
 
 **Resistor settings:**
 
-In standard card you will find 3 x 0Ohm resistors (jumpers) in R1,R2 and R3. <s>To use SPI you will need to replace all 3 resistors with 3 x 10K (accordly datasheet). This is quite trick since space it's really small and you will need a tiny solder and if you have shacking hands forget it. I don't have 3 SMD resistors so I managed to use 3 small 10K passtrough hole resistors (picture pretty soon).</s>
-Eastrising was wrong! The best you can do here it's **desolder R1,R2,R3 and also C1 and C2!!!** The two condenser are on MOSI and SCLK line (bad impact on the waveform so take it out) and the purpose of R1 to R3 it's pullup the SPI lines, a very bad thing to do with DIY MCU's where those line come straight from the processor without any buffer. In many MCU's like Arduino or Teensy the SCLK have a 1K resistor plus a LED, the additional pullup can be too much for that pin, infact I got one Teensy 3.1 with an unusable pin 13 for that reason.
+In standard card you will find 3 x 0Ohm resistors (jumpers) in R1,R2 and R3. <s>To use SPI you will need to replace all 3 resistors with 3 x 10K (accordly Eastrising datasheet). This is quite trick since space it's really small and you will need a tiny solder and if you have shacking hands forget it. I don't have 3 SMD resistors so I managed to use 3 small 10K passtrough hole resistors (picture pretty soon).</s>
+UPDATE MARCH 2015. I just discovered that R1/R2/R3 are pullup resistors that affect MOSI,MISO and SCLK lines (probably because this display uses SPImode3), this cause troubles with other SPI devices and since it's easy to add those resistors on the display pins i raccomand to **desolder R1,R2,R3 and also C1 and C2!!! (that causes excessive waveform distortion at high speed)** In many MCU's like Arduino or Teensy the SCLK have a 1K resistor plus a LED, the additional pullup can be too much for that pin, infact I got one Teensy 3.1 with an unusable pin 13 for that reason.
 
 The resistor from R4 to R8 should be mounted if you will plan to use the keyboard matrix feature of the RA8875 (100K).
 
