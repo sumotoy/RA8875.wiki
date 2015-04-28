@@ -1,0 +1,5 @@
+Some RA8875 devices come with a resistive touchscreen handled directly by the tft driver, this library support that already.<br>
+But some vendors included a capacitive touchscreen based on FT5206 chip (I2C) and this library support it as well without use any external code!<br>
+If you plan to use your own library for the resistive/capacitive/bionical/whatever touchscreen you can magically disconnect all the related code support from library by uncommenting *#define USE_EXTERNALTOUCH*<br>
+Back to the capacitive touch screen, you need to connect to the I2C pin of your MCU, you need also a free pin for the Interrupt, Teensy can use almost any pin, UNO has hardcoded to pin 2.<br>Remember that Teensy 3 needs 2 pullup resistor on I2C lines, I choosed 2.1Kb and I drive I2C at 400Khz from the library.<br>
+There's an example ready for you in the library folder with a lot of comments...
