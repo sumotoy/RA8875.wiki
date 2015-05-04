@@ -4,7 +4,7 @@ After lot of tests ad hours spent on SD cards plus RA8875 (on Teensy 3.1) here's
  - 2) You NEED the last SD library by Paul Stoffregen! The original arduino/adafruit one will NOT work (see note about Bill Greyman's SDfat exception).
  - 3) You NEED a SERIOUS SD adaptor! Any chinese/ebay one will NOT work, even the simpliest one, ditto! Reason? many! Useless resistors, condensers, bad connections, etc.
 If you have Eastrising display, do not think that onboard SD adaptor will work! It will NOT WORK, same reason, useless resistors, capacitors, long lines, etc.
-The BEST SD adaptor that work 100% of the times I find is the one in photo, hand made! No useless stuff and short connections, the best.
+The BEST SD adaptor that work 100% of the times I find is the one https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149, hand made! No useless stuff and short connections, the best.
  - 4) You NEED a branded ORIGINAL SD card! There are too many fakes around, and possible an HC one level 10.
 
 Note:<br>
