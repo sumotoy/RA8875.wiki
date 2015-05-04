@@ -34,7 +34,7 @@ Unfortunatly not all SPI drived library are able to accept alternative SCLK and 
 ```
 **Now we need to instantiate the RA8875 library:**
 ```
-RA8875 tft = RA8875(RA_CS);//from 0.69 I do not use the special init for the aternative SPI pins
+RA8875 tft = RA8875(RA_CS,255,7,14);
 ```
 **Create some audio components:**
 ```
