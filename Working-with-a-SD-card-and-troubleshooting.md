@@ -7,6 +7,8 @@ If you have Eastrising display, do not think that onboard SD adaptor will work! 
 The BEST SD adaptor that work 100% of the times I find is the one https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149, hand made! No useless stuff and short connections, the best.
  - 4) You NEED a branded ORIGINAL SD card! There are too many fakes around, and possible an HC one level 10.
 
+![SPI fix](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem3.png)
+
 Note:<br>
 The SDfat from Bill Greyman will work but be sure to enable Spi Transactions flag on library (follow Bill's notes to do that #define ENABLE_SPI_TRANSACTION 1). The only problem I got
 it's I was unable to use alternative NATIVE SPI lines with this library (only software SPI lines), maybe I'm wrong and someone can correct me but I cannot find a way to do that.
