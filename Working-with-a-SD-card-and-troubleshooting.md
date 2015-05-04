@@ -8,7 +8,7 @@ The BEST SD adaptor that work 100% of the times I find is the one in photo, hand
  - 4) You NEED a branded ORIGINAL SD card! There are too many fakes around, and possible an HC one level 10.
 
 Note:<br>
-The SDfat from Bill Greayman will work but be sure to enable Spi Transactions flag on library (follow Bill's notes to do that #define ENABLE_SPI_TRANSACTION 1). The only problem I got
+The SDfat from Bill Greyman will work but be sure to enable Spi Transactions flag on library (follow Bill's notes to do that #define ENABLE_SPI_TRANSACTION 1). The only problem I got
 it's I was unable to use alternative NATIVE SPI lines with this library (only software SPI lines), maybe I'm wrong and someone can correct me but I cannot find a way to do that.
 The SD card holder from Audio Board of PJRC worked, it's high quality and lines cannot be shorter! Since the audio card use most lines for audio you should be use the alternative SPI lines with that.
 
