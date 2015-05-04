@@ -21,4 +21,7 @@ How Fast is?<br>
 Do not expect that your image appear instantantly on screen because it will not happen! There are too many variables, the REAL speed of the SD card,
 the wiring you are using, etc. Also keep in mind that SD library have to decode the bmp and actually only lines of pixels can be injected to the RA8875
 (maybe in a near future I will find another solution).
+
+Still not working?<br>
+I spent hours to fix this, tested with tons of SD cards. Not working? Well, you forget something or you think that your SD holder it's good because was working on Arduino UNO and SHOULD works on Teensy... Forget all!!<br> Teensy works at 3v3 and it's capable of high speed SPI so DO NOT USE CHINESE SD HOLDER, they are literally CRAP, even the simpliest one has useless resistors and shitty soldering, you need to place SD holder very near MCU to keep short as possible SPI lines! For isolating the RA8875 you MUST use the 74hc125 and place NEAR MCU and SD card holder, the 74hc buffer will prevent SPI lines from RA8875 to interfere.
  
