@@ -29,8 +29,8 @@ If you want proceed, look at **resistor settings**<br>
 
 **Resistor settings:**
 
-In standard card you will find 3 x 0Ohm resistors (jumpers) in R1,R2 and R3. <s>To use SPI you will need to replace all 3 resistors with 3 x 10K (accordly Eastrising datasheet). This is quite trick since space it's really small and you will need a tiny solder and if you have shacking hands forget it. I don't have 3 SMD resistors so I managed to use 3 small 10K passtrough hole resistors (picture pretty soon).</s>
-UPDATE MARCH 2015. I just discovered that R1/R2/R3 are pullup resistors that affect MOSI,MISO and SCLK lines (probably because this display uses SPImode3), this cause troubles with other SPI devices and since it's easy to add those resistors on the display pins i raccomand to **desolder R1,R2,R3 and also C1 and C2!!! (that causes excessive waveform distortion at high speed)** In many MCU's like Arduino or Teensy the SCLK have a 1K resistor plus a LED, the additional pullup can be too much for that pin, infact I got one Teensy 3.1 with an unusable pin 13 for that reason.
+In standard card you will find 3 x 0Ohm resistors (jumpers) in R1,R2 and R3. <s>To use SPI you will need to replace all 3 resistors with 3 x 10K (accordly Eastrising datasheet). This is quite trick since space it's really small and you will need a tiny solder and if you have shacking hands forget it. I don't have 3 SMD resistors so I managed to use 3 small 10K passtrough hole resistors (picture pretty soon).</s><br>
+UPDATE MARCH 2015. I just discovered that R1/R2/R3 are pullup resistors that affect MOSI,MISO and SCLK lines (probably because this display uses SPImode3), this cause troubles with other SPI devices and since it's easy to add those resistors on the display pins I raccomand to **desolder R1,R2,R3 and also C1 and C2!!! (that causes excessive waveform distortion at high speed)** In many MCU's like Arduino or Teensy the SCLK have a 1K resistor plus a LED, the additional pullup can be too much for that pin, infact I got one Teensy 3.1 with an unusable pin 13 for that reason. *Please remember that this is NOT really needed if you isolate the RA8875 with a 74HC125 circuit (as described in wiki) and you must proceed ONLY if you are able to do this or you can damage your display!*
 
 The resistor from R4 to R8 should be mounted if you will plan to use the keyboard matrix feature of the RA8875 (100K).
 
@@ -55,9 +55,9 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 **JP2**
 
 * 10: INT pin (detect when touch screen has been touched!, apply only for resistive touch displays)
-* 11: RESET <s>(There's an internal reset circuit so I will leave this unconnected)</s> It's optional, you can use or not...
+* 11: RESET It's optional, you can use or not, I'm actually using it.
 
-**JP4**
+**JP4** (This SD holder not always work! I strongly siggest don't use it!!!)
 
 * 1:  -NC-
 * 2:  CS
