@@ -1,7 +1,7 @@
 Buydisplay offer to send the display already configured for use with SPI but if you need to do yourself here's. (this for 480x272 but should be almost the same for others)
 <br>**ADDITION from 14-3-2015.**<br>
-If you buy a eastrising fome BuyDisplay already setup for SPI you probably have to modify yourself to fix SPI compatibility with other devices!<br>
-This should not be a problem since you just need to desolder some SMD component (with a little bit of brute force anyone can do that) but if you are not able to do that better ask to someone that have soldering experience! The display use tiny pcb tracks and too much heat can damage line and your display will be un-usable. Without those modifications the unit it's not compatible with other SPI devices on the same line and can stressing out your MCU pin (the one working at 3V3).<br>
+If you buy a eastrising fome BuyDisplay already setup for SPI you probably have to modify yourself to fix SPI compatibility with other devices! This actually *not needed* if you plan to isolate RA8875 with a 74HC125 or you plan to use the display standalone.<br>
+If you want to procede (**at your risk**) you just need to desolder some SMD component (you must be careful since you can damage PCB) *but if you are not able to do that better ask to someone that have soldering experience!* The display use tiny pcb tracks and too much heat can damage line and your display will be un-usable. Without those modifications the unit it's not compatible with other SPI devices on the same line and can stressing out your MCU pin (the one working at 3V3).<br>
 If you want proceed, look at **resistor settings**<br>
 
 ***
