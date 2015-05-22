@@ -18,21 +18,21 @@ In brief here's wiring:<br>
 
 Eastrising Keypad connector:
 
-- 1: Ki0 -> keypad line 0 (connect a 10K resistor to 3V3) [matrix input]
-- 2: Ki1 -> keypad line 1 (connect a 10K resistor to 3V3) [matrix input]
-- 3: Ki2 -> keypad line 2 (connect a 10K resistor to 3V3) [matrix input]
-- 4: Ki3 -> keypad line 3 (connect a 10K resistor to 3V3) [matrix input]
-- 5: Ki4 -> keypad line 4 (connect a 10K resistor to 3V3) [matrix input]
-- 6: Ko0 -> keypad row  0 [matrix output]
-- 7: Ko1 -> keypad row  1 [matrix output]
-- 8: Ko2 -> keypad row  2 [matrix output]
-- 9: Ko3 -> keypad row  3 [matrix output]
+- 1: **Ki0** -> keypad line 0 (connect a 10K resistor to 3V3) [matrix input]
+- 2: **Ki1** -> keypad line 1 (connect a 10K resistor to 3V3) [matrix input]
+- 3: **Ki2** -> keypad line 2 (connect a 10K resistor to 3V3) [matrix input]
+- 4: **Ki3** -> keypad line 3 (connect a 10K resistor to 3V3) [matrix input]
+- 5: **Ki4** -> keypad line 4 (connect a 10K resistor to 3V3) [matrix input]
+- 6: **Ko0** -> keypad row  0 [matrix output]
+- 7: **Ko1** -> keypad row  1 [matrix output]
+- 8: **Ko2** -> keypad row  2 [matrix output]
+- 9: **Ko3** -> keypad row  3 [matrix output]
 
 Frequently asked questions:
 
-- Q:If I leaved jumper J1..J5 and decide to NOT use the keypad it will interfere with normal TFT operation?
-- R:NO, It works as before.
-- Q:I decided to use a smaller matrix, there's drawbacks?
-- R:In that case you must leave the 10K pullup resistor connected to the unused matrix line or you get garbage!
+- **Q**:If I leaved jumper J1..J5 and decide to NOT use the keypad it will interfere with normal TFT operation?
+- **R**:NO, It works as before.
+- **Q**:I decided to use a smaller matrix, there's drawbacks?
+- **R**:In that case you must leave the 10K pullup resistor connected to the unused matrix line or you get garbage!
 
 To be continued: (soon the software setup and options for using interrupt pin)
