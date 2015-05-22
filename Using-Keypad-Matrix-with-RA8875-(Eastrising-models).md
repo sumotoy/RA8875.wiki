@@ -28,4 +28,11 @@ Eastrising Keypad connector:
 - 8: Ko2 -> keypad row  2
 - 9: Ko3 -> keypad row  3
 
+Frequently asked questions:
+
+- Q:If I leaved jumper J1..J5 and decide to NOT use the keypad it will interfere with normal TFT operation?
+- R:NO, It works as before.
+- Q:I decided to use a smaller matrix, there's drawbacks?
+- R:In that case you must leave the 10K pullup resistor connected to the unused matrix line or you get garbage!
+
 To be continued: (soon the software setup and options for using interrupt pin)
