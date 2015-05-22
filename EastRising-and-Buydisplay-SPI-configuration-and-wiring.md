@@ -67,7 +67,3 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 * 6:  MISO
 * 7:  -NC-
 * 8:  Card Detection (optional)
-
-**Other**
-
-This display have the reset circuit incorporated so use of this pin it's optional, in that case leave unconnected.
