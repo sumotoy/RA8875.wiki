@@ -15,9 +15,12 @@ Here's a list of Pros and Cons that will help you to decide if this if what you 
 * Patterns support
 * DMA support
 * BTE fast graphic operation support
-* Layers support (not for all resolutions!)
+* Layers support <s>(not for screen larger than 480x272)</s> (limited to 256 colors for screens > 480x272).
 * Hardware scroll
 * 800x480 support even with 8 bit MCU
+* Configurable INT features
+* 2 x internal PWM generators
+* 2 x GPIO
 
 ## CONS
 * Communication can be slow! remember that it's hardware accellerated so this doesn't mean slow display.
@@ -28,4 +31,14 @@ Here's a list of Pros and Cons that will help you to decide if this if what you 
 * No image-buffer support (at list I cannot find one), it uses chip internal image-buffer and write at pixel level big screen it's extremely slow so not usable for frame buffering or video, loading images from SD card, etc.
 * Works in SPImode3 so it's prone to create problems with other SPI devices non SPImode3 on the same line.
 
-In conclusion, this is an amazing chip for build interfaces even on slow MCU and relative big TFT, not possible with other solutions! Too bad that RAiO never fixed some hardware problems and added a way to use it as frame-buffer, if so it can be the absolute dominator!
+
+#### About RA8875 chip
+This is amazing device, if you read the capabilities you will shocked but all come at a price...<br>
+It cannot act as framebuffer device so forget video and fast loading images even using it's 16 bit bus, it have almost every drawing functions internally hardware accellerated so it's perfectly suitable for drawing interfaces and text mixed to graphics fast and without using cpu resources.<br>
+Since all drawing commands are mostly macros, it has a MASSIVE amount of registers, prolly one of the biggest resource driven chip I ever see, really hudge datasheet, it takes a lot of time go deep inside it.<br>
+Do you think that driving with 8 or 16 bit interface will be much faster than Serial? I really don't think so!
+The problem is that chip needs time to perform a command! In brief, the scenario it's something like this:<br>
+You tell it to draw a rect by send rect macros command and colors, the chip starts it's job but you cannot send another command until has finished it's job so you have to check it's register or the WAIT pin before send another command.<br>
+This almost for every command. Also drawing bitmap images it's a slow job, there's not a way to send chunks of data, at list I haven't find a working way, the only fast way to get a picture fast on screen is use internal DMA and a optional SPI Flash memory pre-programmed and controlled directly by the chip!<br>
+Since it's not a great advantage to use it with 8/16 parallel interface I choosed 4 Wire SPI because it's prolly the best choice for this chip.<br>
+After several months digging inside the crowdly world of RA8875 registers I find out that this chip has quite a lot hardware bugs and issues so developing this library was (and still...) a nightmare so please be patient!<br>
