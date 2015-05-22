@@ -15,7 +15,7 @@ Here's a list of Pros and Cons that will help you to decide if this if what you 
 * Patterns support
 * DMA support
 * BTE fast graphic operation support
-* Layers support <s>(not for screen larger than 480x272)</s> (limited to 256 colors for screens > 480x272).
+* Layers support (limited to 256 colors for screens > 480x272).
 * Hardware scroll
 * 800x480 support even with 8 bit MCU
 * Configurable INT features
