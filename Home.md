@@ -1,6 +1,6 @@
 Welcome to the RA8875 wiki!
 
-Here's alist of Pros and Cons that will help you to decide if this if what you are looking for...
+Here's a list of Pros and Cons that will help you to decide if this if what you are looking for...
 
 ## PROS
 * All drawing functions accellerated
