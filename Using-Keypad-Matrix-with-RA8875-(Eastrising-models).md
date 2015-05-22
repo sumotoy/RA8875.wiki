@@ -1,0 +1,31 @@
+As promised I provided library support for this feature!<br>
+Only some boards has PIN exposed for using a Keypad, the Eastrising boards have a dedicated connector.<br>
+Before all you have to enable this feature on the board, by default all Eastrising cards have the following jumper pads shorted:
+ - J1
+ - J2
+ - J3
+ - J4
+ - J5
+
+You have to open all of them.
+
+Next, there's 5 SMD resistor to solder (accordly Estrising Datasheet), they ask for 5x100K, BUT!<br>
+During my test I discovered that 100K it's not the right value, the pullup it's too weak and I got a lot of garbage. Instead I've used 5x10K and worked well.<br>
+YOU DON'T NEED TO SOLDER RESISTORS ON BOARD, if you are not able to do that you can use a much simpler alternative!<br>
+You can solder common resistor between each input to 3V3, they are just pullups!<br>
+
+In brief here's wiring:<br>
+
+Eastrising Keypad connector:
+
+- 1: Ki0 -> keypad line 0 (connect a 10K resistor to 3V3)
+- 2: Ki1 -> keypad line 1 (connect a 10K resistor to 3V3)
+- 3: Ki2 -> keypad line 2 (connect a 10K resistor to 3V3)
+- 4: Ki3 -> keypad line 3 (connect a 10K resistor to 3V3)
+- 5: Ki4 -> keypad line 4 (connect a 10K resistor to 3V3)
+- 6: Ko0 -> keypad row  0
+- 7: Ko1 -> keypad row  1
+- 8: Ko2 -> keypad row  2
+- 9: Ko3 -> keypad row  3
+
+To be continued: (soon the software setup and options for using interrupt pin)
