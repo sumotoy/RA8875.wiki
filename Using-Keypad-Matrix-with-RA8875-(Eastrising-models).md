@@ -1,4 +1,4 @@
-As promised I provided library support for this feature!<br>
+As promised I provided library to support the 5x4 keypad matrix scanner inside RA8875<br>
 Only some boards has PIN exposed for using a Keypad, the Eastrising boards have a dedicated connector.<br>
 Before all you have to enable this feature on the board, by default all Eastrising cards have the following jumper pads shorted:
  - J1
