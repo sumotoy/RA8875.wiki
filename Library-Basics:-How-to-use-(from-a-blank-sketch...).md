@@ -1,4 +1,6 @@
 # Minimal setup
+The RA8875 library it's extremely configurable so it can be difficult understand how to use, this is why I included a lot of examples! Every MCU has it's features, DUE has Extended SPI, Teensy 3.1 can use alternative SPI pins, Teensy LC can use a second SPI bus, this library let you use all those features so you can easily introduce RA8875 in your project.<br>
+
 
 ### 1) Include libraries:
 We first need to include libraries:
@@ -13,18 +15,58 @@ We first need to include libraries:
 #define RA8875_CS 2 // see below
 #define RA8875_RST //any pin or don't use
 ```
-On Teensy 3.1 you cannot use any pin for CS! use 2,6,9,10,15,20,21,22,23.<br>
+On Teensy 3.0, 3.1 and LC you cannot use any pin for CS! use 2,6,9,10,15,20,21,22,23.<br>
 On Arduino UNO and 8 bit Arduino's you can use ANY pin for CS.<br>
 On Arduino DUE you better look the Arduino Specifications (I don't have one).<br>
+
 
 ### 3) Create an instance!
 
 ```
 RA8875 tft = RA8875(RA8875_CS);
 ```
-or
+or<br>
 ```
 RA8875 tft = RA8875(RA8875_CS,RA8875_RST);
+```
+ONLY **Teensy LC** can use a *second SPI BUS*:<br>
+
+```
+RA8875 tft = RA8875(RA8875_CS,RA8875_RST,true);//this used ONLY with Teensy LC will use second SPI bus.
+```
+
+Teensy 3.1 let you choose alternative MISO,MOSI and SCLK pin (see Teensy 3.1 docs)<br>
+
+```
+RA8875 tft = RA8875(RA8875_CS,RA8875_RST,alt_mosi,alt_sclk,alt_miso);
+```
+
+If you are using **Capacitive Touch Screen FT5206** here's instances:<br>
+
+for Teensy 3.1:<br>
+
+```
+#define RA8875_INT 2
+RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT);
+//or
+//RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT,alt_mosi,alt_sclk,alt_miso);
+```
+
+for Teensy LC:<br>
+
+```
+#define RA8875_INT 2
+RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT);
+//or
+//RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT,true);//it will use the second SPI bus
+```
+
+
+for UNO,DUE:<br>
+
+```
+#define RA8875_INT 2
+RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT);
 ```
 
 ### 4) Setup!
