@@ -19,6 +19,6 @@ The **Reset Pin** should completely reset RA8875 but in the real world some regi
 During the fix of setRotation issues I found another bug, the RA8875 forget some parameter previously assigned when you touch the scan registers...Again solved by some library workaround<br>
 Another bug, the *user uploaded chars cannot be sized*. Once upped if you touch font size you will see garbage, this is clearly another bug, grr.<br>
 **The 10Mhz ceiling for some register**<br>
-Accordly datasheet the hardware limit for RA8875 should be 12Mhz, I'm currently find out that 14Mhz it's the top limit but some register cannot be writed at more than 10Mhz!<br>
+Accordly datasheet the hardware limit for RA8875 should be 12Mhz, I'm currently find out that <s>14Mhz</s> 20Mhz it's the top limit but some register cannot be writed at more than 10Mhz!<br>
 The command *DCR_CIRCLE_START has an hardware issue when a SPI over 10Mhz* it's used, the circles result in garbage!<br>
 *Registers TPXH,TPYH,TPXYL cannot be writed at more than 10Mhz* or result in garbage!<br>
