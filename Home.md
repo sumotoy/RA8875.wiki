@@ -22,6 +22,7 @@ Here's a list of Pros and Cons that will help you to decide if this if what you 
 * 2 x internal PWM generators
 * 2 x GPIO (extendable to 4)
 * Internal hardware accellerated 16bit color conversion to 8bit.
+* It's the only way to use a tiny MCU with big screens! And you get touch support too!
 
 ## CONS
 * Documentation it's nearly a nightmare, the code examples are almost useless.
