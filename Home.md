@@ -35,6 +35,8 @@ Here's a list of Pros and Cons that will help you to decide if this if what you 
 * No continuous command-data streaming, you need to trigger CS after every command.
 * No image-buffer support (at list I cannot find one), it uses chip internal image-buffer and write at pixel level big screen it's extremely slow so not usable for frame buffering or video, loading images from SD card, etc.
 * Works in SPImode3 so it's prone to create problems with other SPI devices non SPImode3 on the same line.
+* Has internal pullup in MISO output! You are forced to add some external stuff for share SPI with other devices.
+* The SPI lines are generally weak, very noisy sensitives, pay big attention to wires lenght, etc.
 
 
 #### About RA8875 chip
