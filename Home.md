@@ -20,14 +20,19 @@ Here's a list of Pros and Cons that will help you to decide if this if what you 
 * 800x480 support even with 8 bit MCU
 * Configurable INT features
 * 2 x internal PWM generators
-* 2 x GPIO
+* 2 x GPIO (extendable to 4)
+* Internal hardware accellerated 16bit color conversion to 8bit.
 
 ## CONS
+* Documentation it's nearly a nightmare, the code examples are almost useless.
+* The BTE engine it's a mess, fast but needs months to be understood.
 * Communication can be slow! remember that it's hardware accellerated so this doesn't mean slow display.
-* Clumsy FLASH SPI chip access, you need to program the optional flash chip before solder it!
-* At 800x480, 65K color --> NO Layer support.
+* No Arc drawing macro! RAiO forget this, too bad...
+* Weird FLASH SPI chip access, you need to program the optional flash chip before solder it!
+* At 800x480, 65K color --> NO Layer support (ok, it's a hardware limitation, you can still using it at 8 bit).
 * Faster with 8/16 bit instead SPI? Don't expect too much!
-* Hardware Accellerated --> A lot of commands!
+* Hardware Accellerated --> Closed Procedures!
+* No continuous command-data streaming, you need to trigger CS after every command.
 * No image-buffer support (at list I cannot find one), it uses chip internal image-buffer and write at pixel level big screen it's extremely slow so not usable for frame buffering or video, loading images from SD card, etc.
 * Works in SPImode3 so it's prone to create problems with other SPI devices non SPImode3 on the same line.
 
