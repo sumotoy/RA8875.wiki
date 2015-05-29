@@ -39,4 +39,5 @@ I never tested but should be working (**if you are able to force it working in S
 A capacitive touch version also exists, if you plan to use it remember to remove comment to USE_EXTERNALTOUCH
 in library and provide one compatible since it uses a chip that I do not support yet.
 For sure it has the non-tristate hardware problem easy to solve (see wiki) but I have not any informations if it has the same pullup resistor problem of the Eastrising one and needs the 74HC125 as well for SPI compatibility with other SPI devices.<br>
-I will NOT raccomand this board, it's a bit expensive and lack of documentation, also the waveshare support ignore any question about...
+I will **NOT raccomand this board**, it's a bit expensive and lack of documentation, also the waveshare support ignore any question about...<br>
+*If you have some documentation or waveshare support give me some infos I will happy to provide compatibility but actually I do not support.*
