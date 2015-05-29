@@ -6,9 +6,8 @@
 {click over image for video}<br>
 
 <table>
-<tr>
-<td><b>Operation</b></td><td><b>Ms</b></td>
-</tr>
+<tr><td> Benchmark</td><td></td></tr>
+<tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
 <tr><td>Screen fill</td><td>8576</td></tr>
 <tr><td>Test Pixel</td><td>176</td></tr>
 <tr><td>Test Pixels</td><td>116864</td></tr>
