@@ -5,5 +5,23 @@
 [![video test](http://i.ytimg.com/vi/0bfABrtmPV0/mqdefault.jpg)](http://www.youtube.com/embed/0bfABrtmPV0)
 {click over image for video}<br>
 
+- Screen fill              8576 
+- Test Pixel               176 
+- Test Pixels              116864 
+- Text                     11804 
+- Lines                    97200
+- Horiz/Vert Lines         90280
+- Rectangles (outline)     152968
+- Rectangles (filled)      153256
+- Circles (filled)         231216
+- Circles (outline)        228636
+- Triangles (outline)      27608
+- Triangles (filled)       50672
+- Rounded rects (outline)  303952
+- Rounded rects (filled)   625732
+
 ***
+
+
+
 
