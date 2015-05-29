@@ -6,7 +6,7 @@
 {click over image for video}<br>
 
 <table>
-<tr><td> Benchmark</td><td></td></tr>
+<tr><td><center>Benchmark</center></td><td></td></tr>
 <tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
 <tr><td>Screen fill</td><td>8576</td></tr>
 <tr><td>Test Pixel</td><td>176</td></tr>
