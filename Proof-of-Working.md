@@ -5,20 +5,25 @@
 [![video test](http://i.ytimg.com/vi/0bfABrtmPV0/mqdefault.jpg)](http://www.youtube.com/embed/0bfABrtmPV0)
 {click over image for video}<br>
 
-- Screen fill              8576 
-- Test Pixel               176 
-- Test Pixels              116864 
-- Text                     11804 
-- Lines                    97200
-- Horiz/Vert Lines         90280
-- Rectangles (outline)     152968
-- Rectangles (filled)      153256
-- Circles (filled)         231216
-- Circles (outline)        228636
-- Triangles (outline)      27608
-- Triangles (filled)       50672
-- Rounded rects (outline)  303952
-- Rounded rects (filled)   625732
+<table>
+<tr>
+<td><b>Operation</b></td><td><b>Ms</b></td>
+</tr>
+<tr><td>Screen fill</td><td>8576</td></tr>
+<tr><td>Test Pixel</td><td>176</td></tr>
+<tr><td>Test Pixels</td><td>116864</td></tr>
+<tr><td>Text</td><td>11804</td></tr>
+<tr><td>Lines</td><td>97200</td></tr>
+<tr><td>Horiz/Vert Lines</td><td>90280</td></tr>
+<tr><td>Rectangles (outline)</td><td>152968</td></tr>
+<tr><td>Rectangles (filled)</td><td>153256</td></tr>    
+<tr><td>Circles (filled)</td><td>231216</td></tr>
+<tr><td>Circles (outline)</td><td>228636</td></tr>
+<tr><td>Triangles (outline)</td><td>27608</td></tr>
+<tr><td>Triangles (filled)</td><td>50672</td></tr>
+<tr><td>Rounded rects (outline)</td><td>303952</td></tr>
+<tr><td>Rounded rects (filled)</td><td>625732</td></tr>
+</table>
 
 ***
 
