@@ -55,5 +55,36 @@
 
 ***
 
+* Processor: **Teensy LC at 48Mhz** - SPI normal
+* Display: **Eastrising 800x480 7"** with Capacitive Screen<br>
+* Code: **0.69b63** (0.70 preview)<br>
+* Example: **Benchmarks.ino**<br><br>
+
+
+[![video test](https://i.ytimg.com/vi/yZlfk1MpJsQ/1.jpg)](http://www.youtube.com/embed/yZlfk1MpJsQ)
+{click over image for video}<br>
+<table>
+<tr><td><center>Benchmark</center></td><td></td></tr>
+<tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
+<tr><td>Screen fill</td><td>8827</td></tr>
+<tr><td>Test Pixel</td><td>284</td></tr>
+<tr><td>Test Pixels</td><td>188289</td></tr>
+<tr><td>Text</td><td>18333</td></tr>
+<tr><td>Lines</td><td>135386</td></tr>
+<tr><td>Horiz/Vert Lines</td><td>139195</td></tr>
+<tr><td>Rectangles (outline)</td><td>167217</td></tr>
+<tr><td>Rectangles (filled)</td><td>167833</td></tr>    
+<tr><td>Circles (filled)</td><td>363944</td></tr>
+<tr><td>Circles (outline)</td><td>364069</td></tr>
+<tr><td>Triangles (outline)</td><td>39922</td></tr>
+<tr><td>Triangles (filled)</td><td>64786</td></tr>
+<tr><td>Rounded rects (outline)</td><td>408434</td></tr>
+<tr><td>Rounded rects (filled)</td><td>745014</td></tr>
+</table>
+
+On this one the SPI code it's not optimized and looks quite slow!<br>
+
+***
+
 
 
