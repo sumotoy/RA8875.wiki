@@ -86,5 +86,92 @@ On this one the SPI code it's not optimized and looks quite slow!<br>
 
 ***
 
+* Processor: **DUE** - SPI normal with _FASTSSPORT enabled
+* Display: **Eastrising 800x480 7"** with Capacitive Screen<br>
+* Code: **0.69b64** (0.70 preview)<br>
+* Example: **Benchmarks.ino**<br><br>
 
 
+[![SPI norm](https://i.ytimg.com/vi/yZlfk1MpJsQ/1.jpg)]
+
+<table>
+<tr><td><center>Benchmark</center></td><td></td></tr>
+<tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
+<tr><td>Screen fill</td><td>8460</td></tr>
+<tr><td>Test Pixel</td><td>80</td></tr>
+<tr><td>Test Pixels</td><td>53266</td></tr>
+<tr><td>Text</td><td>4715</td></tr>
+<tr><td>Lines</td><td>64434</td></tr>
+<tr><td>Horiz/Vert Lines</td><td>52182</td></tr>
+<tr><td>Rectangles (outline)</td><td>140944</td></tr>
+<tr><td>Rectangles (filled)</td><td>140870</td></tr>    
+<tr><td>Circles (filled)</td><td>141685</td></tr>
+<tr><td>Circles (outline)</td><td>139582</td></tr>
+<tr><td>Triangles (outline)</td><td>17461</td></tr>
+<tr><td>Triangles (filled)</td><td>38389</td></tr>
+<tr><td>Rounded rects (outline)</td><td>135355</td></tr>
+<tr><td>Rounded rects (filled)</td><td>520198</td></tr>
+</table>
+
+
+***
+
+* Processor: **DUE** - SPI Extended
+* Display: **Eastrising 800x480 7"** with Capacitive Screen<br>
+* Code: **0.69b64** (0.70 preview)<br>
+* Example: **Benchmarks.ino**<br><br>
+
+
+[![SPI Extended](https://i.ytimg.com/vi/yZlfk1MpJsQ/1.jpg)]
+
+<table>
+<tr><td><center>Benchmark</center></td><td></td></tr>
+<tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
+<tr><td>Screen fill</td><td>8446</td></tr>
+<tr><td>Test Pixel</td><td>114</td></tr>
+<tr><td>Test Pixels</td><td>75613</td></tr>
+<tr><td>Text</td><td>6296</td></tr>
+<tr><td>Lines</td><td>76427</td></tr>
+<tr><td>Horiz/Vert Lines</td><td>65868</td></tr>
+<tr><td>Rectangles (outline)</td><td>145280</td></tr>
+<tr><td>Rectangles (filled)</td><td>145333</td></tr>    
+<tr><td>Circles (filled)</td><td>180397</td></tr>
+<tr><td>Circles (outline)</td><td>178009</td></tr>
+<tr><td>Triangles (outline)</td><td>21195</td></tr>
+<tr><td>Triangles (filled)</td><td>42985</td></tr>
+<tr><td>Rounded rects (outline)</td><td>179979</td></tr>
+<tr><td>Rounded rects (filled)</td><td>558060</td></tr>
+</table>
+
+
+***
+
+* Processor: **DUE** - SPI normal, no _FASTSSPORT
+* Display: **Eastrising 800x480 7"** with Capacitive Screen<br>
+* Code: **0.69b64** (0.70 preview)<br>
+* Example: **Benchmarks.ino**<br><br>
+
+
+[![SPI standard](https://i.ytimg.com/vi/yZlfk1MpJsQ/1.jpg)]
+
+<table>
+<tr><td><center>Benchmark</center></td><td></td></tr>
+<tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
+<tr><td>Screen fill</td><td>8491</td></tr>
+<tr><td>Test Pixel</td><td>137</td></tr>
+<tr><td>Test Pixels</td><td>90884</td></tr>
+<tr><td>Text</td><td>7633</td></tr>
+<tr><td>Lines</td><td>83563</td></tr>
+<tr><td>Horiz/Vert Lines</td><td>74335</td></tr>
+<tr><td>Rectangles (outline)</td><td>148164</td></tr>
+<tr><td>Rectangles (filled)</td><td>148278</td></tr>    
+<tr><td>Circles (filled)</td><td>206683</td></tr>
+<tr><td>Circles (outline)</td><td>205035</td></tr>
+<tr><td>Triangles (outline)</td><td>23601</td></tr>
+<tr><td>Triangles (filled)</td><td>45546</td></tr>
+<tr><td>Rounded rects (outline)</td><td>208430</td></tr>
+<tr><td>Rounded rects (filled)</td><td>581622</td></tr>
+</table>
+
+
+***
