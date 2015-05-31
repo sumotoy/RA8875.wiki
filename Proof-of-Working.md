@@ -28,7 +28,7 @@
 
 * Processor: **Teensy 3.1 at 96Mhz**
 * Display: **Eastrising 800x480 7"** with Capacitive Screen<br>
-* Code: **0.69b60** (0.70 preview)<br>
+* Code: **0.69b63** (0.70 preview)<br>
 * Example: **Benchmarks.ino**<br><br>
 
 
