@@ -32,6 +32,8 @@
 * Example: **Benchmarks.ino**<br><br>
 
 
+[![video test](https://i.ytimg.com/vi/F7SSlfm3xRw/mqdefault.jpg)](http://www.youtube.com/embed/F7SSlfm3xRw)
+{click over image for video}<br>
 <table>
 <tr><td><center>Benchmark</center></td><td></td></tr>
 <tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
