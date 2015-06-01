@@ -9,7 +9,7 @@ The **ER-TFTM050-3** has jumper J8 but must be closed since this display doesn't
 ***
 
 **About Supply:**<br>
-Working at 3v3 needs more current so it will never work with Teensy LC, some display works with Teensy 3.1 and 3.0 but you are in the very dangerous zone and you can damage the internal regulator of Teensy CPU. Due has stronger regulator so can prolly work, UNO works either, probably only Yun cannot support all that current.<br>
+Working at 3v3 needs more current so it will never work with Teensy LC, some display works with Teensy 3.1 and 3.0 but you are in the very dangerous zone and you can damage the internal regulator of Teensy CPU. Due has stronger regulator so can prolly work, UNO works either, probably only Yun cannot support all that current because it have to feed the wifi module.<br>
 The best way isuse an external supply and connect ground between your CPU and the new regulator (they have to share the same ground!), apply also a decoupler capacitor near the supply legs (from 1uF to 10uF max) jut to prevent oscillations...<br>
 
 ***
