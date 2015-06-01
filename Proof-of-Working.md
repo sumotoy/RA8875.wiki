@@ -55,6 +55,35 @@
 
 ***
 
+* Processor: **Teensy 3.1 at 96Mhz**
+* Display: **Eastrising 800x480 5"** ER-TFTM050-3 <br>
+* Code: **0.69b64** (0.70 preview)<br>
+* Example: **Benchmarks.ino**<br><br>
+
+
+[![video test](https://i.ytimg.com/vi/F7SSlfm3xRw/mqdefault.jpg)](http://www.youtube.com/embed/F7SSlfm3xRw)
+{click over image for video}<br>
+<table>
+<tr><td><center>Benchmark</center></td><td></td></tr>
+<tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
+<tr><td>Screen fill</td><td>8320</td></tr>
+<tr><td>Test Pixel</td><td>49</td></tr>
+<tr><td>Test Pixels</td><td>32368</td></tr>
+<tr><td>Text</td><td>3193</td></tr>
+<tr><td>Lines</td><td>54443</td></tr>
+<tr><td>Horiz/Vert Lines</td><td>40208</td></tr>
+<tr><td>Rectangles (outline)</td><td>137108</td></tr>
+<tr><td>Rectangles (filled)</td><td>137025</td></tr>    
+<tr><td>Circles (filled)</td><td>109861</td></tr>
+<tr><td>Circles (outline)</td><td>108242</td></tr>
+<tr><td>Triangles (outline)</td><td>14215</td></tr>
+<tr><td>Triangles (filled)</td><td>34555</td></tr>
+<tr><td>Rounded rects (outline)</td><td>96959</td></tr>
+<tr><td>Rounded rects (filled)</td><td>487786</td></tr>
+</table>
+
+***
+
 * Processor: **Teensy LC at 48Mhz** - SPI normal
 * Display: **Eastrising 800x480 7"** with Capacitive Screen<br>
 * Code: **0.69b63** (0.70 preview)<br>
