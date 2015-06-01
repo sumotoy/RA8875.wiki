@@ -3,6 +3,8 @@ Buydisplay offer to send the display already configured for use with SPI but if 
 If you buy a eastrising fome BuyDisplay already setup for SPI you probably have to modify yourself to fix SPI compatibility with other devices! This actually *not needed* if you plan to isolate RA8875 with a 74HC125 or you plan to use the display standalone.<br>
 If you want to procede (**at your risk**) you just need to desolder some SMD component (you must be careful since you can damage PCB) *but if you are not able to do that better ask to someone that have soldering experience!* The display use tiny pcb tracks and too much heat can damage line and your display will be un-usable. Without those modifications the unit it's not compatible with other SPI devices on the same line and can stressing out your MCU pin (the one working at 3V3).<br>
 If you want proceed, look at **resistor settings**<br>
+**ADDITION 01/06/2015**<br>
+The **ER-TFTM050-3** has jumper J8 but must be closed since this display doesn't have the internal regulator from 5V to 3V3, this mean yuo are forced to supply 3V3 only!<br>
 
 ***
 
