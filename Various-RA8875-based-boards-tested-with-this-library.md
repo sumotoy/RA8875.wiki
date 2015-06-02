@@ -38,6 +38,7 @@ the RAiO datasheet one so basically 16/8 bit or Serial interface, only 3V3 level
 I never tested but should be working (**if you are able to force it working in SPI mode!**), actually the infos online talk about 24 bit parallel or 8080 parallel only!
 A capacitive touch version also exists, if you plan to use it remember to remove comment to USE_EXTERNALTOUCH
 in library and provide one compatible since it uses a chip that I do not support yet.
-For sure it has the non-tristate hardware problem easy to solve (see wiki) but I have not any informations if it has the same pullup resistor problem of the Eastrising one and needs the 74HC125 as well for SPI compatibility with other SPI devices.<br>
-BEWARE! Wavesharing have almost non existing datasheet, the only info about protocol it's 'parallel' so NO SPI mode at the time I write this, this mean NO SUPPORT because my library works only (and forever) in SPI. I'm not receiving any infos from them, I hope that I will get soon some useful infos or I will forced to do not raccomand their products since support it's almost non existant.<br>
+For sure it has the non-tristate hardware problem easy to solve (see wiki) but I have not any informations if it has the same pullup resistor problem of the Eastrising one and needs the 74HC125 as well for SPI compatibility with other SPI devices.<br><br>
+
+### BEWARE! Wavesharing have almost non existing datasheet, the only info about protocol it's 'parallel' so NO SPI mode at the time I write this, this mean NO SUPPORT because my library works only (and forever) in SPI. I'm not receiving any infos from them, I hope that I will get soon some useful infos or I will forced to do not raccomand their products since support it's almost non existant.<br>
 
