@@ -1,7 +1,8 @@
 "Adafruit RA8875 Driver Board for 40-pin TFT Touch Displays":http://www.adafruit.com/products/1590
 !http://www.adafruit.com/images/970x728/1590-08.jpg(adafruit)!
 This board doesn't have any TFT, you should provide yourself. It's a simple board with RA8875 and a level converter (74HC4050) plus other some accessory component, it has the resistive touch-screen connectors and works only in SPI, doesn't have Ext FONT ROM support, Flash Ram, matrix external keypad and SD (anyway this is always useless in any board since they never work). 
-It should support tft from 320x240 to 800x480.
+It should support tft from 320x240 to 800x480.<br>
+This library support the most popular 272x480 and 800x400, if you have any 640x480 or a 320x240 tell me and I will add the initializer in no time, I've decided to do not support it in the release simply because I never see a display with those dimensions in the market attached to RA8875 chip!<br>
 This board use GPXIO 1 to turn on the backlight power supply so the library have the support for that.
 It can work with 3V3 to 5V logic since it has onboard level converter
 A little bit overpriced to me, also have a tft hanging around, connected with a supertiny zif connector it's not the beast deal.
@@ -24,7 +25,7 @@ When you buy one of those board you'll need to choose the configuration so I giv
  * Flash Memory chip? It's already supported by library. Unfortunatly you will need to program it before solder in the board. If you are not a champion in SMD soldering, forget it and use the useful SD card, slow but I'm study a way to speedup loading process.
 
 Very good boards and very cheap...
-Even this board lack of the 74hc125 for MISO *and for all other SPI pins to isolate RAiO chip for compatibility with other SPI devices.* This board have a serious problem in the SPI lines that are all pullups by resistors, also 2 condenser distort waveforms and can cause problems at high speed and limit compatibility with other SPI devices, there's a workaround (check Eastrising configuration in Wiki) but you need to desolder 3 resistors and 2 condensers, not a big deal to do that but check if you are able to do that!
+Even this board lack of the 74hc125 for MISO and for all other SPI pins to isolate RAiO chip for compatibility with other SPI devices. This board have a curious problem with the SPI lines that are all pullups by resistors, also 2 condenser distort waveforms and can cause problems at high speed and limit compatibility with other SPI devices, there's a workaround (check Eastrising configuration in Wiki) but you need to desolder 3 resistors and 2 condensers, not a big trouble to do but check if you are able to do that!
 Using the 74HC125 solution can help you a lot and you can leave this component soldered but probably you will have to slow down a bit the SPI frequency.
 
 
