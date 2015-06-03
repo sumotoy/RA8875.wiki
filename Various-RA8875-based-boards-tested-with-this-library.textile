@@ -42,4 +42,6 @@ in library and provide one compatible since it uses a chip that I do not support
 For sure it has the non-tristate hardware problem easy to solve (see wiki) but I have not any informations if it has the same pullup resistor problem of the Eastrising one and needs the 74HC125 as well for SPI compatibility with other SPI devices.<br><br>
 
 **BEWARE!** Wavesharing have almost non existing datasheet, the only info about protocol it's 'parallel' so NO SPI mode at the time I write this, this mean NO SUPPORT because my library works only (and forever) in SPI. I'm not receiving any infos from them, I hope that I will get soon some useful infos or I will forced to do not raccomand their products since support it's almost non existant.<br>
+**UPDATE 03/06/2015** I sent several email to Waveshare support, offer to supply all the code support for their RA8875 products for free but need infos about to connect their products in SPI, NO RESPONSE<br>
+Since then, I strongly suggest to stay away from Waveshare products, no support mean loosing time and money, they offer only schematics and (bad) code for STM, no Screen datasheet but worst thing is that not respond to emails.<br><br>
 
