@@ -82,7 +82,8 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 * 10: INT pin (detect when touch screen has been touched!, apply only for resistive touch displays)
 * 11: RESET It's optional, you can use or not, I'm actually using it.
 
-**JP4** (This SD holder not always work! I strongly siggest don't use it!!!)
+**JP4** 
+NOTE: This SD holder has useless resistors and capacitors, it will not work with fast CPU and can create problems with SPI bus due capacitors, i STRONGLY suggest you avoid it!!!!<br>
 
 * 1:  -NC-
 * 2:  CS
