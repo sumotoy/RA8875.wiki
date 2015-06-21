@@ -45,7 +45,23 @@ The resistor from R4 to R8 should be mounted if you will plan to use the keyboar
 
 **Connections:**
 
-![wiring](https://github.com/sumotoy/RA8875/blob/master/documentation/eastrising_connections.png)
+**ER-TFTM050-2**<br>
+![ER-TFTM050-2](https://github.com/sumotoy/RA8875/blob/gh-pages/docs/ER-TFTM050-2.png)
+<br><br>
+
+***
+
+**ER-TFTM050-3**<br>
+![ER-TFTM050-3](https://github.com/sumotoy/RA8875/blob/gh-pages/docs/ER-TFTM050-3.png)
+<br><br>
+
+***
+
+**ER-TFTM070-5**<br>
+![ER-TFTM070-5](https://github.com/sumotoy/RA8875/blob/gh-pages/docs/ER-TFTM070-5.png)
+<br><br>
+
+***
 
 Once you have setup for SPI you can finally connect it.
 For SPI you will need to populate connector **JP1**  but if you plan to use internal resistive touch screen you will need at list a pin from connector **JP2** as well!
