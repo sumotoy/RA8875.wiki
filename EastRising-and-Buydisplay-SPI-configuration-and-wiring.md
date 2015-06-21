@@ -66,7 +66,7 @@ The resistor from R4 to R8 should be mounted if you will plan to use the keyboar
 Once you have setup for SPI you can finally connect it.
 For SPI you will need to populate connector **JP1**  but if you plan to use internal resistive touch screen you will need at list a pin from connector **JP2** as well!
 
-**JP1**
+**JP1**<br>
 
 * 1:  GND
 * 2:  GND
@@ -77,12 +77,12 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 * 7:  MOSI
 * 8:  SCLK
 
-**JP2**
+**JP2**<br>
 
 * 10: INT pin (detect when touch screen has been touched!, apply only for resistive touch displays)
 * 11: RESET It's optional, you can use or not, I'm actually using it.
 
-**JP4** 
+**JP4**<br>
 NOTE: This SD holder has useless resistors and capacitors, it will not work with fast CPU and can create problems with SPI bus due capacitors, i STRONGLY suggest you avoid it!!!!<br>
 
 * 1:  -NC-
