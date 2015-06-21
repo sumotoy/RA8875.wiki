@@ -3,7 +3,6 @@ The RST pin should be connected since (in contrast to EastRising) it doesn't hav
 Adafruit choose to use the RA8875 GPIO1 (2 port, but just one used) for generate PWM for display so this library have a special initialization for this board that enable PWM1 as adafruit request:<br>
 
 + Adafruit_480x272
-+ Adafruit_640x480
 + Adafruit_800x480
 
 As almost all RA8875 design even this one have the MISO non-tristate hardware bug (at list at the time I'm writing this) but remember that this chip works in SPImode3 so it should be isolated from other SPI devices to avoid problems<br>
