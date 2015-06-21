@@ -29,24 +29,32 @@ Very good boards and very cheap...
 Even this board lack of the 74hc125 for MISO and for all other SPI pins to isolate RAiO chip for compatibility with other SPI devices. This board have a curious problem with the SPI lines that are all pullups by resistors, also 2 condenser distort waveforms and can cause problems at high speed and limit compatibility with other SPI devices, there's a workaround (check Eastrising configuration in Wiki) but you need to desolder 3 resistors and 2 condensers, not a big trouble to do but check if you are able to do that!
 Using the 74HC125 solution can help you a lot and you can leave this component soldered but probably you will have to slow down a bit the SPI frequency.
 
+
+***
+
+"EastRising 5'' capacitive touch":http://www.buydisplay.com/default/5-inch-tft-lcd-module-800x480-display-w-controller-i2c-serial-spi
+!https://github.com/sumotoy/RA8875/blob/gh-pages/images/ER-TFTM050_2.JPG(EastRising5c)!
+Selled by "BuyDisplay":http://www.buydisplay.com
+
 ***
 
 "EastRising 7'' capacitive touch":http://www.buydisplay.com/default/7-inch-lcd-module-capacitive-touch-screen-panel-i2c-spi-serial
 !https://github.com/sumotoy/RA8875/blob/gh-pages/images/ER-TFTM070.JPG(EastRising7)!
 Selled by "BuyDisplay":http://www.buydisplay.com
+
+
 ***
 
 "WaveShare 7" resistive/capacitive touch":http://www.wvshare.com/product/7inch-Resistive-Touch-LCD-C.htm
-!http://www.wvshare.com/img/preview/7inch-Resistive-Touch-LCD-C_l.jpg(WaveShare7)!
+!https://github.com/sumotoy/RA8875/blob/gh-pages/images/east.jpg(WaveShare7)!<br>
+<br>
+<b>NOT RACCOMANDED - Actually NO SPI and weak support!</b><br>
 
 This board looks similar to the EastRising one but no Font Chip or SPI Flash mounted, btw there's pads for soldering but I'm not sure if are connected. By a quick look to schematics the circuit looks pretty same
 the RAiO datasheet one so basically 16/8 bit or Serial interface, only 3V3 level and supply.
 I never tested but should be working (**if you are able to force it working in SPI mode!**), actually the infos online talk about 24 bit parallel or 8080 parallel only!
-A capacitive touch version also exists, if you plan to use it remember to remove comment to USE_EXTERNALTOUCH
-in library and provide one compatible since it uses a chip that I do not support yet.
-For sure it has the non-tristate hardware problem easy to solve (see wiki) but I have not any informations if it has the same pullup resistor problem of the Eastrising one and needs the 74HC125 as well for SPI compatibility with other SPI devices.<br><br>
 
 **BEWARE!** Wavesharing have almost non existing datasheet, the only info about protocol it's 'parallel' so NO SPI mode at the time I write this, this mean NO SUPPORT because my library works only (and forever) in SPI. I'm not receiving any infos from them, I hope that I will get soon some useful infos or I will forced to do not raccomand their products since support it's almost non existant.<br>
 **UPDATE 03/06/2015** I sent several email to Waveshare support, offer to supply all the code support for their RA8875 products for free but need infos about to connect their products in SPI, NO RESPONSE<br>
-Since then, I strongly suggest to stay away from Waveshare products, no support mean loosing time and money, they offer only schematics and (bad) code for STM, no Screen datasheet but worst thing is that not respond to emails.<br><br>
+Since then, I strongly suggest to stay away from Waveshare products, no support mean loosing time and money, they offer only schematics and (bad) code for STM, no Screen datasheet but worst thing is that not respond to emails and I will not support this products until they change mind and provide support.<br><br>
 
