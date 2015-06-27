@@ -1,7 +1,3 @@
-
-From *0.68b7* I have finally breaked the SPI speed bottleneck and fixed SPIMode so better you test if it's still working for you, please note that high SPI speeds needs short and firmly soldered cables, if your project have not this needed features you may have to tune the *SPI_MULT* parameter in the R8875.h file from the actual value to a lower one, even at 1 (that act as was before the SPI speedup)<br>
-<br>
-
 * 0.49b1:<s>Fixed 800x480 initialization</s>
 * 0.49b7:Complete rebuilded touch screen stuff, now much easier and super easy to calibrate
 (note: this version have different Touch Screen approach so commands changed! Examples where updated to reflect changes)
