@@ -51,20 +51,23 @@ If you have troubles the old version it's in the folder OldVersions.
 * 0.69b35: Lot of bugs fixed! Fixed an important issue with circle (RA8875 bug)
 * 0.69b36: Fixed resistive touch issues, fixed a bug in RA8875 that prevent correct reading of Touch coordinates at more than 10Mhz SPI
 
-<b>RA8875 0.70b5 introduces many new features but also several changes in commands!</b>
+***
+
+<b>RA8875 0.70b5 introduces many new features but also several changes in commands!</b><br>
 This is a list of changed stuff and features:<br>
 
-- Massive changes at the TouchScreen routines, now capacitive and resistive can use ISR or digitalRead with maximum flexibility so you can switch easily display without have to write again a lot of code.
-- User external Fonts now integrated with the text commands of the RA8875. You can now use print,write,setCursor,getCursor,setFontScale,setInterline,setFontColor with external user defined fonts and select an external font has been integrated in setFont command (see examples). User extenal fonts can benefit of the new setCursor(x,y,CENTER) and setCursor(CENTER,CENTER) and println commands!
-- Removed INT pin from instances, this has been necessary since there's a new routine that handle INT attachment of the RA8875 that can used for many purposes, watch examples and wiki so see the changes in the instances.
+- Massive changes at the **TouchScreen routines**, now capacitive and resistive can use ISR or digitalRead with maximum flexibility so you can switch easily display without have to write again a lot of code.
+- **User external Fonts now integrated with the text commands** of the RA8875. You can now use print,write,setCursor,getCursor,setFontScale,setInterline,setFontColor with external user defined fonts and select an external font has been integrated in setFont command (see examples). User extenal fonts can benefit of the new setCursor(x,y,CENTER) and setCursor(CENTER,CENTER) and println commands!
+- **Removed INT pin from instances**, this has been necessary since there's a new routine that handle INT attachment of the RA8875 that can used for many purposes, watch examples and wiki so see the changes in the instances.
 - Most examples has been changed to reflect new commands.
-- Added drawLineAngle in 2 forms, now create round Gauges was never so easy (see example)
-- Added drawQuad and fillQuad to create quadrilaters (filled or not), a must have for 3D.
-- Added drawPolygon to create polygons from 3 vertices to circles with rotation.
-- Added drawArc, a very complex command that can create nice looking Gauges in a snap.
-- Added drawMesh for create points of meshes.
+- Added **drawLineAngle** in 2 forms, now create round Gauges was never so easy (see example)
+- Added **drawQuad** and **fillQuad** to create quadrilaters (filled or not), a must have for 3D.
+- Added **drawPolygon** to create polygons from 3 vertices to circles with rotation.
+- Added **drawArc**, a very complex command that can create nice looking Gauges in a snap.
+- Added **drawMesh** for create points of meshes.
+- **Changed userSettings**, now easier.
 
-<b>The 0.70b5 introduces also a lot of fixes.</b><br>
+**The 0.70b5 introduces also a lot of fixes.**<br>
 
 - Fixed resitive TouchScreen bug (hardware related) that get stuck in several situations.
 - Fixed SD pixel streaming to read images from SD card (see example).
@@ -73,7 +76,9 @@ This is a list of changed stuff and features:<br>
 - The library take care of tracking cursor position without expensive SPI calls to the chip.
 - Library now handle SPI calls well over limit of the RA8875 without drawbacks, a slowDown SPI routine will automatically slow down and rise up SPI speed as needed to ensure the faster SPI communication and together SPI transaction will ensure the max compatibility with other SPI devices.
 - Lot of small fixes, many routines has been changed internally.
-<br>
+
+***
+
 I'm doing my best to get the most of this chip but it's a big work, as you can see it has a lot of hardware issues and documentation rarely help so I have literally spend weeks to fix issues and get everything woks as should do. I'm the first user of these libraries, I have developed to use with my projects so I need that everithing works as expected.
 If you find any issue (or better) a solution to a problem please let me know and I will include a fix or your fix in the next release together with your name and my thanks!
 Just remember that changes has to be useful to all users, so avoid color defines or too complicated and almost never useful functions.<br>
