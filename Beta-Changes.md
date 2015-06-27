@@ -62,6 +62,13 @@ This is a list of changed stuff and features:<br>
 - Added **drawArc**, a very complex command that can create nice looking Gauges in a snap.
 - Added **drawMesh** for create points of meshes.
 - **Changed userSettings**, now easier.
+- drawCircle x0,y0 can use CENTER.
+- fillCircle x0,y0 can use CENTER.
+- drawPolygon cx,cy can use CENTER.
+- drawEllipse xCenter,yCenter can use CENTER.
+- fillEllipse xCenter,yCenter can use CENTER.
+- drawCurve xCenter,yCenter can use CENTER.
+- fillCurve xCenter,yCenter can use CENTER.
 
 **The 0.70b5 introduces also a lot of fixes.**<br>
 
@@ -71,6 +78,7 @@ This is a list of changed stuff and features:<br>
 - An hardware limitation of the RA8875 cannot track the font colors, the library fixed this limitation.
 - The library take care of tracking cursor position without expensive SPI calls to the chip.
 - Library now handle SPI calls well over limit of the RA8875 without drawbacks, a slowDown SPI routine will automatically slow down and rise up SPI speed as needed to ensure the faster SPI communication and together SPI transaction will ensure the max compatibility with other SPI devices.
+- Fixed drawCurve and fillCurve issues when rotating.
 - Lot of small fixes, many routines has been changed internally.
 
 ***
