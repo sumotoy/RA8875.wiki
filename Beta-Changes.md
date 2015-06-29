@@ -69,6 +69,7 @@ This is a list of changed stuff and features:<br>
 - fillEllipse xCenter,yCenter can use CENTER.
 - drawCurve xCenter,yCenter can use CENTER.
 - fillCurve xCenter,yCenter can use CENTER.
+- width() and height() now have an extra parameter, width(true),height(true) will return the absolute value regardless rotation.
 
 **The 0.70b5 introduces also a lot of fixes.**<br>
 
@@ -79,6 +80,10 @@ This is a list of changed stuff and features:<br>
 - The library take care of tracking cursor position without expensive SPI calls to the chip.
 - Library now handle SPI calls well over limit of the RA8875 without drawbacks, a slowDown SPI routine will automatically slow down and rise up SPI speed as needed to ensure the faster SPI communication and together SPI transaction will ensure the max compatibility with other SPI devices.
 - Fixed drawCurve and fillCurve issues when rotating.
+- Fixed EXT Font Rom issues, was not working for most ROM, now yes.
+- Fixed prinln for EXT fonts.
+- Fixed INT font precise positioning plus support for variable width font.
+- Fixed several issues with EXT Font rom parameters, now functions related works ONLY when EXT rom active.
 - Lot of small fixes, many routines has been changed internally.
 
 ***
