@@ -42,7 +42,8 @@ This is a list of changed stuff and features:<br>
 
 ***
 
-I'm doing my best to get the most of this chip but it's a big work, as you can see it has a lot of hardware issues and documentation rarely help so I have literally spend weeks to fix issues and get everything woks as should do. I'm the first user of these libraries, I have developed to use with my projects so I need that everithing works as expected.
-If you find any issue (or better) a solution to a problem please let me know and I will include a fix or your fix in the next release together with your name and my thanks!
+Before asking, please look at examples!<br>
+Issue free? I'm triyng my best but this chip it's a 1/2 inc nightmare!<br>
+If you find any issue or you have a solution to a problem please let me know and I will include a fix or your fix in the next release together with your name and my thanks!<br>
 Just remember that changes has to be useful to all users, so avoid color defines or too complicated and almost never useful functions.<br>
-<b>0.70b5 will be released really soon!</b>
+<b>0.70b5 it's not out yet, but will be released soon!</b>
