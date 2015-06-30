@@ -11,14 +11,14 @@ This is a list of changed stuff and features:<br>
 - Added **drawArc**, a very complex command that can create nice looking Gauges in a snap.
 - Added **drawMesh** for create points of meshes.
 - **Changed userSettings**, now easier.
-- drawCircle x0,y0 can use CENTER.
-- fillCircle x0,y0 can use CENTER.
-- drawPolygon cx,cy can use CENTER.
-- drawEllipse xCenter,yCenter can use CENTER.
-- fillEllipse xCenter,yCenter can use CENTER.
-- drawCurve xCenter,yCenter can use CENTER.
+- drawCircle **x0,y0** can use **CENTER**.
+- fillCircle **x0,y0** can use **CENTER**.
+- drawPolygon **cx,cy** can use **CENTER**.
+- drawEllipse **xCenter,yCenter** can use **CENTER**.
+- fillEllipse **xCenter,yCenter** can use **CENTER**.
+- drawCurve **xCenter,yCenter** can use **CENTER**.
 - fillCurve xCenter,yCenter can use CENTER.
-- width() and height() now have an extra parameter, width(true),height(true) will return the absolute value regardless rotation.
+- width() and height() now have an extra parameter, width(**true**),height(**true**) will return the _absolute value regardless rotation_.
 
 **The 0.70b5 introduces also a lot of fixes.**<br>
 
