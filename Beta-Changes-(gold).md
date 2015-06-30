@@ -24,6 +24,8 @@ This is a list of changed stuff and features:<br>
 - fillCurve **xCenter,yCenter** can use **CENTER**.
 - width() and height() now have an extra parameter, width(**true**),height(**true**) will return the _absolute value regardless rotation_.
 
+***
+
 ## Bugs Fixed (so far):
 - Fixed resitive TouchScreen bug (hardware related) that get stuck in several situations.
 - Fixed SD pixel streaming to read images from SD card (see example).
@@ -39,6 +41,13 @@ This is a list of changed stuff and features:<br>
 - Fixed an issue with showUserChar and font scaling.
 - Fixed a tiny issue with CGRAM fonts.
 - Fixed a bug with ROM Fonts, there's no interline stored so I correctly handle new line as it should.
+
+***
+## ToDo:
+- Finishing KeyScan.
+- Adding 2 byte text decoder (already have an initial support).
+- Compressed font decoder (already started).
+- Font Converter application to convert user fonts.
 
 ***
 
