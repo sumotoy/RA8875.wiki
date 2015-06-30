@@ -24,18 +24,18 @@ This is a list of changed stuff and features:<br>
 
 - Fixed resitive TouchScreen bug (hardware related) that get stuck in several situations.
 - Fixed SD pixel streaming to read images from SD card (see example).
-- Fixed a problem with brightness (now take count of the system speed).
+- Fixed a tiny problem with brightness (now take count of the system speed).
 - An hardware limitation of the RA8875 cannot track the font colors, the library fixed this limitation.
 - The library take care of tracking cursor position without expensive SPI calls to the chip.
 - Library now handle SPI calls well over limit of the RA8875 without drawbacks, a slowDown SPI routine will automatically slow down and rise up SPI speed as needed to ensure the faster SPI communication and together SPI transaction will ensure the max compatibility with other SPI devices.
 - Fixed drawCurve and fillCurve issues when rotating.
-- Fixed EXT Font Rom issues, was not working for most ROM, now yes.
+- Fixed Font ROM issues, finally working. Added an example with ER3304_1 and ER3303_1.
 - Fixed prinln for EXT fonts.
 - Fixed INT font precise positioning plus support for variable width font.
 - Fixed several issues with EXT Font rom parameters, now functions related works ONLY when EXT rom active.
-- Lot of small fixes, many routines has been changed internally.
 - Fixed an issue with showUserChar and font scaling.
 - Fixed a tiny issue with CGRAM fonts.
+- Fixed a bug with ROM Fonts, there's no interline stored so I correctly handle new line as it should.
 
 ***
 
