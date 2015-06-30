@@ -1,6 +1,10 @@
-<b>RA8875 0.70b5 introduces many new features but also several changes in commands!</b><br>
+0.70b5 will be the 'gold' release, I expect most bug fixed and all features supported<br>
+<b>RA8875 0.70b5 introduces many new features but also several changes in commands and procedures!</b><br>
 This is a list of changed stuff and features:<br>
 
+***
+
+## The Changes (and adds on):
 - Massive changes at the **TouchScreen routines**, now capacitive and resistive can use ISR or digitalRead with maximum flexibility so you can switch easily display without have to write again a lot of code.
 - **User external Fonts now integrated with the text commands** of the RA8875. You can now use print,write,setCursor,getCursor,setFontScale,setInterline,setFontColor with external user defined fonts and select an external font has been integrated in setFont command (see examples). User extenal fonts can benefit of the new setCursor(x,y,CENTER) and setCursor(CENTER,CENTER) and println commands!
 - **Removed INT pin from instances**, this has been necessary since there's a new routine that handle INT attachment of the RA8875 that can used for many purposes, watch examples and wiki so see the changes in the instances.
@@ -20,8 +24,7 @@ This is a list of changed stuff and features:<br>
 - fillCurve **xCenter,yCenter** can use **CENTER**.
 - width() and height() now have an extra parameter, width(**true**),height(**true**) will return the _absolute value regardless rotation_.
 
-**The 0.70b5 introduces also a lot of fixes.**<br>
-
+## Bugs Fixed (so far):
 - Fixed resitive TouchScreen bug (hardware related) that get stuck in several situations.
 - Fixed SD pixel streaming to read images from SD card (see example).
 - Fixed a tiny problem with brightness (now take count of the system speed).
