@@ -1,3 +1,4 @@
+## Please note that this related to the old version, I'm actually coding a better one called 0.70, see wiki:
 * 0.49b1:<s>Fixed 800x480 initialization</s>
 * 0.49b7:Complete rebuilded touch screen stuff, now much easier and super easy to calibrate
 (note: this version have different Touch Screen approach so commands changed! Examples where updated to reflect changes)
