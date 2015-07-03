@@ -1,4 +1,4 @@
-**BEWARE! Waveshare do not give any info about use their RA8875 line in SPI mode**, actually all boards are set for parallel (that I DO NOT SUPPORT) so the following directions are not functioning at all! I leaved on just to be a direction for the people who want experiment some solution.<br><br>
+**BEWARE! Waveshare do not give any info about use their RA8875 line in SPI mode**, actually all boards are set for parallel (that I DO NOT SUPPORT)<br><br>
 **UPDATE 03/07/2015**
 After almost a month, Waveshare responded to my emails, in brief:<br>
 _...we dont offer any support for SPI, only parallel mode..._<br>
