@@ -6,8 +6,24 @@ After lot of tests ad hours spent on SD cards plus RA8875 (on Teensy 3.1) here's
 If you have Eastrising display, do not think that onboard SD adaptor will work! It will NOT WORK, same reason, useless resistors, capacitors, long lines, etc.
 The BEST SD adaptor that work 100% of the times I find is the one https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149, hand made! No useless stuff and short connections, the best.
  - 4) You NEED a branded ORIGINAL SD card! There are too many fakes around, and possible an HC one level 10.
+ - 5) You have a (probably) shitty chinese SD card holder and you think that eliminate condensers, pullup resistors and series resistor will let you have the thing works? At 99% I will say... NO! I have tried do that but the quality of the chinese SD holder and the horrible PCB design that come with it will prevent you have something works.
 
-![SPI fix](https://github.com/sumotoy/RA8875/blob/master/documentation/TeensyAdapter_schem3.png)
+***
+
+### More analisys on SD cards<br>
+Since I always had troubles with SD cards and Teensy, one day I connected the oscilloscope and tested several cards to see waveforms and levels. The conclusion is that some SD cards have very weak signals, this results in a very sensitive device. Also I have noticed that some SD cards has a MISO output with leves that are near the acceptable zone (or under) so the CPU can easily missing data. I was think to create an SD holder with a a high speed driver/level converter in the future, I'm sure that this will solve the problem.<br>
+
+***
+
+### What worked<br>
+Till now, the best SD card holder it's the one mounted on the PJRC Audio Board because it's good quality and wires are really short.<br>
+A cheap (and homemade) solution is this: https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149<br>
+
+***
+
+### The SPI problem<br>
+RA8875 uses SPI mode 3, SD uses SPI mode 0, they are not compatible in the same SPI BUS! Solution? You may isolate RA8875 SPI bus completely with the following schematics (tested, work!)<br>
+![SPI fix](https://github.com/sumotoy/RA8875/blob/gh-pages/images/TeensyAdapter_schem3.png)
 
 Note:<br>
 The SDfat from Bill Greyman will work but be sure to enable Spi Transactions flag on library (follow Bill's notes to do that #define ENABLE_SPI_TRANSACTION 1). The only problem I got
