@@ -24,7 +24,9 @@ A cheap (and homemade) solution is this: https://forum.pjrc.com/threads/16758-Te
 ***
 
 ### SD fakes<br>
-Fakes? Yes! I'm sorry but this is a chinese phenomenon, they are creating so many fakes that actually I buy stuff only from credited distributors or factories. From time to time I use to buy some cheap stuff on shops around here (I'm in chinatown) and most of the time are fakes, nice packaging, nice decals but the stuff it's a miserable shit. So please buy at list one card from a credited distributor, you will have one surely working card to use as reference. A good one it's the San Card ULTRa HC10.<br>
+Fakes? Yes! I'm sorry but this is a chinese phenomenon, they are creating so many fakes that actually I buy stuff only from credited distributors or factories. From time to time I use to buy some cheap stuff on shops around here (I'm in chinatown) and most of the time are fakes, nice packaging, nice decals but the stuff it's a miserable shit. So please buy at list one card from a credited distributor, you will have one surely working card to use as reference. A good one it's the San Card ULTRA HC10.<br>
+A pray for chinese counterfakers, doing that you will ruin your business! You maybe sell a lot now but in the future nobody will ever buy or trust your business.
+
 
 ***
 
