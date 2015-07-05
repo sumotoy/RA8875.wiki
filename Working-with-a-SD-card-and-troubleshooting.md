@@ -12,6 +12,7 @@ The BEST SD adaptor that work 100% of the times I find is the one https://forum.
 
 ### More analisys on SD cards<br>
 Since I always had troubles with SD cards and Teensy, one day I connected the oscilloscope and tested several cards to see waveforms and levels. The conclusion is that some SD cards have very weak signals, this results in a very sensitive device. Also I have noticed that some SD cards has a MISO output with leves that are near the acceptable zone (or under) so the CPU can easily missing data. I was think to create an SD holder with a a high speed driver/level converter in the future, I'm sure that this will solve the problem.<br>
+You may ask why it works well with low speed CPU... Well, I suppose that at low speed the CPU it's able to handle this or simply the SD cards produce weak signals at high SPI speed!<br>
 
 ***
 
