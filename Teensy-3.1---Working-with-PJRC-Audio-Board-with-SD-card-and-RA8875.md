@@ -25,6 +25,9 @@ With the 74HC125 isolator you can safe use the SD library as well but I strongly
 
 ### About SPI Flash chip and it's library<br>
 With the 74HC125 isolator you can safe use the SPI Flash chip library as well but I strongly suggest to add a resistor between 8.6K to 10K from MEM CS pin to 3V3! This will ensure that SPI Flash not interfere with RA8875 and other SPI devices initializations!<br>
+
+***
+### The RA8875 SPI isolator fixup...<br>
 ![SPI audio fix](https://github.com/sumotoy/RA8875/blob/gh-pages/images/TeensyAdapter_audioboard.png)
 
 **We start to include the libraries needed:**
