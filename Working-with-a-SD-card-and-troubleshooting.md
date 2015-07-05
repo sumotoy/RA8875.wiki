@@ -2,10 +2,10 @@ After lot of tests ad hours spent on SD cards plus RA8875 (on Teensy 3.1) here's
 
  - 1) You NEED to isolate the RA8875 with a 74hc125! This is a restriction of the RA8875 hardware and NO ALTERNATIVE (with ALL display I know).
  - 2) You NEED the last SD library by Paul Stoffregen! The original arduino/adafruit one will NOT work (see note about Bill Greyman's SDfat exception).
- - 3) You NEED a SERIOUS SD adaptor! Any chinese/ebay one will NOT work, even the simpliest one, ditto! Reason? many! Useless resistors, condensers, bad connections, etc.
-If you have Eastrising display, do not think that onboard SD adaptor will work! It will NOT WORK, same reason, useless resistors, capacitors, long lines, etc.
-The BEST SD adaptor that work 100% of the times I find is the one https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149, hand made! No useless stuff and short connections, the best.
- - 4) You NEED a branded ORIGINAL SD card! There are too many fakes around, and possible an HC one level 10.
+ - 3) You NEED a SERIOUS SD adaptor! Any chinese/ebay one will NOT work, even the simpliest one! Reason? many! Useless resistors, condensers, bad connections, bad PCB design, bad soldering, bad quality.
+If you have Eastrising display, do not think that onboard SD adaptor will work! It will NOT WORK, same reason, useless resistors, capacitors, long lines, etc, so forget it!.
+The BEST SD adaptor that work 100% of the times I find is the one https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149, hand made! No useless stuff and short connections, keep near CPU with good decouplig capacitor for supply and short connection and you are in.
+ - 4) You NEED a branded ORIGINAL SD card! There are too many fakes around, and possible an HC one level 10 taht it's not a fake.
  - 5) You have a (probably) shitty chinese SD card holder and you think that eliminate condensers, pullup resistors and series resistor will let you have the thing works? At 99% I will say... NO! I have tried do that but the quality of the chinese SD holder and the horrible PCB design that come with it will prevent you have something works.
 
 ***
@@ -20,6 +20,11 @@ You may ask why it works well with low speed CPU... Well, I suppose that at low 
 Till now, the best SD card holder it's the one mounted on the PJRC Audio Board because it's good quality and wires are really short.<br>
 A cheap (and homemade) solution is this: https://forum.pjrc.com/threads/16758-Teensy-3-MicroSD-guide?p=56149&viewfull=1#post56149<br>
 
+
+***
+
+### SD fakes<br>
+Fakes? Yes! I'm sorry but this is a chinese phenomenon, they are creating so many fakes that actually I buy stuff only from credited distributors or factories. From time to time I use to buy some cheap stuff on shops around here (I'm in chinatown) and most of the time are fakes, nice packaging, nice decals but the stuff it's a miserable shit. So please buy at list one card from a credited distributor, you will have one surely working card to use as reference. A good one it's the San Card ULTRa HC10.<br>
 
 ***
 
