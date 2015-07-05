@@ -58,6 +58,7 @@ The resistor from R4 to R8 should be mounted if you will plan to use the keyboar
 ***
 
 **ER-TFTM070-5**<br>
+This display needs a solid power supply, the backlight consume quite a lot of current and using the USB it's not a good idea, in the best case the voltage will drop down and you will never get working properly!<br>
 ![ER-TFTM070-5](https://github.com/sumotoy/RA8875/blob/gh-pages/docs/ER-TFTM070-5.png)
 <br><br>
 
