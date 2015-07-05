@@ -21,7 +21,7 @@ A cheap (and homemade) solution is this: https://forum.pjrc.com/threads/16758-Te
 
 ***
 
-### The SPI problem<br>
+### The SPI problem with RA8875<br>
 RA8875 uses SPI mode 3, SD uses SPI mode 0, they are not compatible in the same SPI BUS! Solution? You may isolate RA8875 SPI bus completely with the following schematics (tested, work!)<br>
 ![SPI fix](https://github.com/sumotoy/RA8875/blob/gh-pages/images/TeensyAdapter_schem3.png)
 
