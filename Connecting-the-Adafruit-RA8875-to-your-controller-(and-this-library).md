@@ -54,7 +54,7 @@ Now the setup:
 
 ```
 void setup() {
-  tft.begin(Adafruit_480x272);//or Adafruit_640x480 or Adafruit_800x480
+  tft.begin(Adafruit_480x272);//or Adafruit_800x480
 
 
   //bla bla
