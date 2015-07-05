@@ -50,11 +50,8 @@ Selled by "BuyDisplay":http://www.buydisplay.com
 <br>
 <b>NOT RACCOMANDED - Actually NO SPI and weak support!</b><br>
 
-This board looks similar to the EastRising one but no Font Chip or SPI Flash mounted, btw there's pads for soldering but I'm not sure if are connected. By a quick look to schematics the circuit looks pretty same
-the RAiO datasheet one so basically 16/8 bit or Serial interface, only 3V3 level and supply.
-I never tested but should be working (**if you are able to force it working in SPI mode!**), actually the infos online talk about 24 bit parallel or 8080 parallel only!
+This board looks similar to the EastRising one but no Font Chip or SPI Flash mounted, btw there's pads for soldering but I'm not sure if are connected, actually the infos online talk about 24 bit parallel or 8080 parallel only!
 
-**BEWARE!** Wavesharing have almost non existing datasheet, the only info about protocol it's 'parallel' so NO SPI mode at the time I write this, this mean NO SUPPORT because my library works only (and forever) in SPI. I'm not receiving any infos from them, I hope that I will get soon some useful infos or I will forced to do not raccomand their products since support it's almost non existant.<br>
-**UPDATE 03/06/2015** I sent several email to Waveshare support, offer to supply all the code support for their RA8875 products for free but need infos about to connect their products in SPI, NO RESPONSE<br>
-Since then, I strongly suggest to stay away from Waveshare products, no support mean loosing time and money, they offer only schematics and (bad) code for STM, no Screen datasheet but worst thing is that not respond to emails and I will not support this products until they change mind and provide support.<br><br>
+**BEWARE!** The protocol it's 'parallel' so NO SPI mode at the time I write this, this mean NO SUPPORT because my library works only (and forever) in SPI. I sent several email and they respond after one month, no SPI support so now it's official, **do not plan to use waveshare with this library**.<br>
+
 
