@@ -86,7 +86,7 @@ For SPI you will need to populate connector **JP1**  but if you plan to use inte
 * 11: RESET It's optional, you can use or not, I'm actually using it.
 
 **JP4**<br>
-NOTE: This SD holder has useless resistors and capacitors, it will not work with fast CPU and can create problems with SPI bus due capacitors, i STRONGLY suggest you avoid it!!!!<br>
+NOTE: This SD holder has useless resistors and capacitors, it will not work with fast CPU and can create problems with SPI bus due capacitors, i STRONGLY suggest you forget it!!!!<br>
 
 * 1:  -NC-
 * 2:  CS
