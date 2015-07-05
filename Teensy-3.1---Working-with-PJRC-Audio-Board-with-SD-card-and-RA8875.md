@@ -30,6 +30,9 @@ With the 74HC125 isolator you can safe use the SPI Flash chip library as well bu
 ### The RA8875 SPI isolator fixup...<br>
 ![SPI audio fix](https://github.com/sumotoy/RA8875/blob/gh-pages/images/TeensyAdapter_audioboard.png)
 
+***
+
+### The software side...<br>
 **We start to include the libraries needed:**
 ```
 #include <Audio.h>
