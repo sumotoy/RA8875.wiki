@@ -9,11 +9,17 @@ We first need to include libraries:
 #include <RA8875.h>
 ```
 
+If you are using the capacitive touch screen and you have enabled in the user settings you will need to inlude wire as well.<br>
+
+```
+#include <Wire.h>
+```
+
 ### 2) define the pin you want to use (not necessary but good practice)
 
 ```
 #define RA8875_CS 2 // see below
-#define RA8875_RST //any pin or don't use
+#define RA8875_RST 23//any pin or don't use
 ```
 On Teensy 3.0, 3.1 and LC you cannot use any pin for CS! use 2,6,9,10,15,20,21,22,23.<br>
 On Arduino UNO and 8 bit Arduino's you can use ANY pin for CS.<br>
@@ -29,11 +35,6 @@ or<br>
 ```
 RA8875 tft = RA8875(RA8875_CS,RA8875_RST);
 ```
-ONLY **Teensy LC** can use a *second SPI BUS*:<br>
-
-```
-RA8875 tft = RA8875(RA8875_CS,RA8875_RST,true);//this used ONLY with Teensy LC will use second SPI bus.
-```
 
 Teensy 3.1 let you choose alternative MISO,MOSI and SCLK pin (see Teensy 3.1 docs)<br>
 
@@ -41,33 +42,6 @@ Teensy 3.1 let you choose alternative MISO,MOSI and SCLK pin (see Teensy 3.1 doc
 RA8875 tft = RA8875(RA8875_CS,RA8875_RST,alt_mosi,alt_sclk,alt_miso);
 ```
 
-If you are using **Capacitive Touch Screen FT5206** here's instances:<br>
-
-for Teensy 3.1:<br>
-
-```
-#define RA8875_INT 2
-RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT);
-//or
-//RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT,alt_mosi,alt_sclk,alt_miso);
-```
-
-for Teensy LC:<br>
-
-```
-#define RA8875_INT 2
-RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT);
-//or
-//RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT,true);//it will use the second SPI bus
-```
-
-
-for UNO,DUE:<br>
-
-```
-#define RA8875_INT 2
-RA8875 tft = RA8875(RA8875_CS,RA8875_RST,RA8875_INT);
-```
 
 ### 4) Setup!
 
@@ -77,12 +51,8 @@ void setup() {
 }
 ```
 You have different choices here!
- - RA8875_320x240
  - RA8875_480x272
- - RA8875_640x480
  - RA8875_800x480
- - Adafruit_480x272
- - Adafruit_640x480
  - Adafruit_800x480
 
 The adafruit use one pin of the RA8875 for backlight so the library has the support for that!
