@@ -1,5 +1,5 @@
 "Adafruit RA8875 Driver Board for 40-pin TFT Touch Displays":http://www.adafruit.com/products/1590
-!https://github.com/sumotoy/RA8875/blob/gh-pages/images/adafruit.JPG(adafruit)!
+![ada](https://github.com/sumotoy/RA8875/blob/gh-pages/images/adafruit.JPG)
 This board doesn't have any TFT, you should provide yourself. It's a simple board with RA8875 and a level converter (74HC4050) plus other some accessory component, it has the resistive touch-screen connectors and works only in SPI, doesn't have Ext FONT ROM support, Flash Ram, matrix external keypad and SD (anyway this is always useless in any board since they never work). 
 It should support tft from 320x240 to 800x480.<br>
 This library support the most popular 272x480 and 800x400, if you have any 640x480 or a 320x240 tell me and I will add the initializer in no time, I've decided to do not support it in the release simply because I never see a display with those dimensions in the market attached to RA8875 chip!<br>
@@ -11,7 +11,7 @@ I don't know if they have upgraded the board with a 74HC125 as they promised but
 ***
 
 "EastRising 5'' resistive touch":http://www.buydisplay.com/default/tft-5-inch-lcd-display-module-w-controller-board-serial-i2c-ra8875
-!https://github.com/sumotoy/RA8875/blob/gh-pages/images/ER-TFTM050.JPG(EastRising5r)!
+![ER5-1](https://github.com/sumotoy/RA8875/blob/gh-pages/images/ER-TFTM050.JPG)
 Selled by "BuyDisplay":http://www.buydisplay.com
 This board it's pretty complete, have the tft, matrix keyscan accessible, sd card, external ROM FONT and Flash ROM support (optional), all communication protocols (but remember to specify wich one you want when you buy otherwise you will need to solder and desolder some tiny smd resistor!). If you buy the external font rom, it will be installed by manifacturer but if you get the Flash ROM for images it prolly arrive separated, do not install because you need to program it with your images before solder to the board!
 Also you can choose supply from 3v3 to 5v but logic levels always remain at 3V3!!! To connect to arduino uno et similar you will need a **decent** level converter (not the shitty mosfet stuff from Adafruit/Sparkfun/chinese ebay that not work well at speed over 5Mhz), something like **74HC4050** for SPI and a I2C compatible 5V->3V3  of any type (even crappy Mosfet one will work at 400Khz).<br>
@@ -33,20 +33,20 @@ Using the 74HC125 solution can help you a lot and you can leave this component s
 ***
 
 "EastRising 5'' capacitive touch":http://www.buydisplay.com/default/5-inch-tft-lcd-module-800x480-display-w-controller-i2c-serial-spi
-!https://github.com/sumotoy/RA8875/blob/gh-pages/images/ER-TFTM050_2.JPG(EastRising5c)!
+![ER5-2](https://github.com/sumotoy/RA8875/blob/gh-pages/images/ER-TFTM050_2.JPG)
 Selled by "BuyDisplay":http://www.buydisplay.com
 
 ***
 
 "EastRising 7'' capacitive touch":http://www.buydisplay.com/default/7-inch-lcd-module-capacitive-touch-screen-panel-i2c-spi-serial
-!https://github.com/sumotoy/RA8875/blob/gh-pages/images/ER-TFTM070.JPG(EastRising7)!
+![ER7-1](https://github.com/sumotoy/RA8875/blob/gh-pages/images/ER-TFTM070.JPG)
 Selled by "BuyDisplay":http://www.buydisplay.com
 
 
 ***
 
 "WaveShare 7" resistive/capacitive touch":http://www.wvshare.com/product/7inch-Resistive-Touch-LCD-C.htm
-!https://github.com/sumotoy/RA8875/blob/gh-pages/images/east.jpg(WaveShare7)!<br>
+![WS1](https://github.com/sumotoy/RA8875/blob/gh-pages/images/east.jpg)
 <br>
 <b>NOT RACCOMANDED - Actually NO SPI and weak support!</b><br>
 
