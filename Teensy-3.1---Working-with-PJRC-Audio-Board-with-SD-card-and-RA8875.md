@@ -52,8 +52,7 @@ With the 74HC125 isolator you can safe use the SPI Flash chip library as well bu
 ```
 //we are forcing alternative MOSI=7 and SCLK=14 pin here!
 RA8875 tft = RA8875(RA_CS,255,7,14);
-//setting alternative pin will automatically inform SPI library to use the alternative
-//pin with other library as well! So add the other SPI library after this one.
+
 ```
 **Create some audio components:**
 ```
@@ -71,11 +70,8 @@ void setup() {
   SPI.setMOSI(7);  // Audio shield has MOSI on pin 7
   SPI.setSCK(14);  // Audio shield has SCK on pin 14
   tft.begin(RA8875_480x272);//or RA8875_800x480
-  // AudioMemory(12); //this for audio card
-  // audioShield.enable();
-  // audioShield.inputSelect(myInput);
-  // audioShield.volume(0.5);
-  // audioShield.inputLevel(0.9);
+  //setting alternative pin will automatically inform SPI library to use the alternative
+  //pin with other library as well! So add the other SPI library after this one.
   //Now init the SD card! comment all this if not needed
   if (!(SD.begin(SD_CS))) {
     while (1) {
@@ -86,6 +82,12 @@ void setup() {
   else {
     Serial.println("SD card ok");
   }
+  // AudioMemory(12); //this for audio card
+  // audioShield.enable();
+  // audioShield.inputSelect(myInput);
+  // audioShield.volume(0.5);
+  // audioShield.inputLevel(0.9);
+
 
   
   
