@@ -10,9 +10,9 @@ The **ER-TFTM050-3** has jumper J8 but must be closed since this display doesn't
 
 **About Supply:**<br>
 Large display means average high current because the large background area!<br>
-Working at 3v3 needs more current so it will never work with Teensy LC, some display works with Teensy 3.1 and 3.0 but you are in the very dangerous zone and you can damage the internal regulator of Teensy CPU. Due has stronger regulator so can prolly work, UNO works either, probably only Yun cannot support all that current because it have to feed the wifi module.<br>
+Working at 3v3 needs more current so it will never work with Teensy LC, some display works with Teensy 3.1 and 3.0 but you are in the very dangerous zone and you can damage the internal regulator of Teensy CPU. Due has stronger regulator (800ma) so can prolly work ok for 5V but NOT for 3V3, UNO works either for 5V (NOT for 3V3!), probably only Yun cannot support all that current because it have to feed the wifi module.<br>
 The 7" consume quite a lot of current! Please, DO NOT use your USB with this display, even seems working in the best case you will get voltage drops that causes unpredictable results!<br>
-The best way isuse an external supply and connect ground between your CPU and the new regulator (they have to share the same ground!), apply also a decoupler capacitor near the supply legs (from 1uF to 10uF max) jut to prevent oscillations...<br>
+For best results use an external supply and connect ground between your CPU and the new regulator (they have to share the same ground!), apply also a decoupler capacitor near the supply legs (from 1uF to 10uF max) jut to prevent oscillations... When use an external supply you must use the RST pin or your display will not reset correctly.<br>
 
 ***
 
