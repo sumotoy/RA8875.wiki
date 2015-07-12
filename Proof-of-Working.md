@@ -116,11 +116,11 @@ On this one the SPI code it's not optimized and looks quite slow!<br>
 
 * Processor: **DUE** - SPI normal with _FASTSSPORT enabled
 * Display: **Eastrising 800x480 7"** with Capacitive Screen<br>
-* Code: **0.69b64** (0.70 preview)<br>
+* Code: **0.70b6** (0.70 preview2)<br>
 * Example: **Benchmarks.ino**<br><br>
 
-
-[![SPI norm](https://i.ytimg.com/vi/yZlfk1MpJsQ/1.jpg)]
+[![video test due](https://i.ytimg.com/vi/yZlfk1MpJsQ/1.jpg)](https://youtu.be/lIiTnHS15UY)
+{click over image for video}<br>
 
 <table>
 <tr><td><center>Benchmark</center></td><td></td></tr>
