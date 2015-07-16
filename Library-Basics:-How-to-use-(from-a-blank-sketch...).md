@@ -31,7 +31,7 @@ On Arduino DUE you better look the Arduino Specifications (I don't have one).<br
 ```
 RA8875 tft = RA8875(RA8875_CS);
 ```
-or<br>
+or (if you are using the RST pin)<br>
 ```
 RA8875 tft = RA8875(RA8875_CS,RA8875_RST);
 ```
