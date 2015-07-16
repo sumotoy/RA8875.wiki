@@ -63,4 +63,5 @@ tft.begin(RA8875_480x272,8);//set display to 8 bit color depth
 tft.begin(RA8875_480x272,16);//(default) set display for 65K color depth
 ```
 The color depth can be changed on the fly in your code, this allow you to use the layers on screen bigger than 480*272!
-The begin function do several stuff in one time, init the SPI, init Screen, clear screen memory and set it BLACK, so you do not need any other command, from this point you are able to command screen.
+The begin function do several stuff in one time, init the SPI, init Screen, clear screen memory and set it BLACK, so you do not need any other command, from this point you are able to command screen.<br>
+_Set the color depth in begin it's really an optional_, only needed if you are using only 8bit color data.
