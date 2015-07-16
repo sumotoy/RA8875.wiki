@@ -26,7 +26,7 @@ On Arduino UNO and 8 bit Arduino's you can use ANY pin for CS.<br>
 On Arduino DUE you better look the Arduino Specifications (I don't have one).<br>
 
 
-### 3) Create an instance!
+### 3) Create an instance
 
 ```
 RA8875 tft = RA8875(RA8875_CS);
@@ -43,7 +43,7 @@ RA8875 tft = RA8875(RA8875_CS,RA8875_RST,alt_mosi,alt_sclk,alt_miso);
 ```
 
 
-### 4) Setup!
+### 4) Setup
 
 ```
 void setup() {
