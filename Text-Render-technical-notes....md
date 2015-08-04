@@ -33,19 +33,19 @@ If the text has background, before all I calculate text area and fill with recta
 With this method I can deal easily with font background transparency and font scaling by using (for font scaling) filled rect instead line and forget completely of the 'black' pixels.<br>
 Here's the first results in speed:<br>
 
-**optimized mode** (8x8 scaled, sumotoy text,fluide_caps,CENTER x Text):
+**optimized mode** (8x8 scaled, SUMOTOY text,fluide_caps,CENTER(x) Text):
 *   background transparent:	22240ms
 *   filled:			23752ms<br>
 
-**optimized mode** (no scale, sumotoy text,fluide_caps,CENTER x Text):
+**optimized mode** (no scale, SUMOTOY text,fluide_caps,CENTER(x) Text):
 *   background transparent:	15099ms
 *   filled:			15199ms<br>
 
-**old mode** (8x8 scaled sumotoy text,fluide_caps,CENTER x Text):<br>
+**old mode** (8x8 scaled SUMOTOY text,fluide_caps,CENTER(x) Text):<br>
 *   background transparent:	68623ms
 *   filled:			71090ms
 
-**old mode** (no scale, sumotoy text,fluide_caps,CENTER x Text):<br>
+**old mode** (no scale, SUMOTOY text,fluide_caps,CENTER(x) Text):<br>
 *   background transparent:	31854ms
 *   filled:			32269ms
 
