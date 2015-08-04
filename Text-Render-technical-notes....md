@@ -1,0 +1,43 @@
+The RA8875 comes with internal font, rom font support and it's pretty fast but I decided to include external font support as well, commonly named 'render font'.<br>
+Many LCD/TFT libraries have this ability, most use the 'write pixel' method that consist in decode the char glyph in bits and write sequential stream of pixels (1:pixel on, 0:pixel off) but RA8875 its not the right beast to do that since it's drawPixel (even accellerated) it's slow and screen it's too big.<br>
+The goal its:<br>
+*   Fast rendering (of course)
+*   Can use indipendent w and h scaling (any size)
+*   Can use background transparency
+  
+So I have to find alternatives...<br>
+
+## Here's the methods I have tested so far
+
+***
+### Single Line streaming
+This method it's simple, I read an entire line of the glyph by storing in a micro buffer, then I send the entire line by using direct pixel writing (or pixel stream) that it's faster than singlePixel draw since it doesn't need address every pixel.<br>
+This methods has the main drawback that cannot use font scaling, font background transparency it's impossible and.. it was surprisely slow!<br>
+
+### Area stream
+In this methods you define a delimited area that correspond to the w/h of the single glyph then send all the glyph bits sequentially.<br>
+On paper this should work but for some reason I cannot get properly working, also I had difficulties to include font scaling and it's almost impossible font background transparency<br>
+
+### Geometry Compressed Font
+This can be the best method, maybe not for small font size but for big ones can be killing!<br> The major drawback it's compress a font by divide the glyph in small sizes of geometric primitives (that RA8875 render fast by using his hardware accelleration). To be honest I finally get a decent alghorithm to do that (after weeks of developing, nobody does something similar in the past) but actually I decided to keep private.<br>
+The main advantage it's the amazing quality with font scaling and the fast rendering for big sizes, with this method the font became most similar to a vector font than a bitmap, but drawback it's on small sizes where the advantages vanish in slow render.<br>
+Maybe in a future...<br>
+
+### My current approach
+The first rule to get speed is write as less single pixels it's possible and since RA8875 it's extremely fast to write geometrics like filled rects, my first optimizing trick it's write only pixels are ON.<br>
+The second trick it's an algoritm that scans glyph data for concurrent pixels (in blocks of 8,16,24,32,40,48,etc. depends of the glyph width) and write an hardware accellerated line if pixels are ON, move the cursor if are OFF and write the remain pixels with singlePixel draw.<br>
+If the text has background, before all I calculate text area and fill with rectangle.<br>
+With this method I can deal easily with font background transparency and font scaling by using (for font scaling) filled rect instead line and forget completely of the 'black' pixels.<br>
+Here's the first results in speed:<br>
+
+**optimized mode** (8x8 scaled sumotoy text):
+*   background transparent:	22240
+*   filled:			23752<br>
+
+**old mode** (8x8 scaled sumotoy text):<br>
+*   background transparent:	68623
+*   filled:			71090
+
+This results from 8,10 pixel wide fonts but can be better for big fonts where the optimizer alghorithm has more chances to write lines/rect instead of pixels.<br>
+The major drawback it's the complexity of the code, everithing has a cost unfortunatly, but I hope to get better optimization in the future.<br>
+Do not forget that I will support RLE compressed fonts soon and this will halve the RAM/FLASH needs.
