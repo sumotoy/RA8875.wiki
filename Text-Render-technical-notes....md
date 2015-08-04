@@ -4,6 +4,8 @@ The goal its:<br>
 *   Fast rendering (of course)
 *   Can use indipendent w and h scaling (any size)
 *   Can use background transparency
+*   Can use all the features of internal fonts (almost all)
+*   Use the same commands of internal text (setCursor,setTextColor,etc)
   
 So I have to find alternatives...<br>
 
