@@ -33,14 +33,23 @@ If the text has background, before all I calculate text area and fill with recta
 With this method I can deal easily with font background transparency and font scaling by using (for font scaling) filled rect instead line and forget completely of the 'black' pixels.<br>
 Here's the first results in speed:<br>
 
-**optimized mode** (8x8 scaled sumotoy text):
+**optimized mode** (8x8 scaled, sumotoy text,fluide_caps,CENTER x Text):
 *   background transparent:	22240ms
 *   filled:			23752ms<br>
 
-**old mode** (8x8 scaled sumotoy text):<br>
+**optimized mode** (no scale, sumotoy text,fluide_caps,CENTER x Text):
+*   background transparent:	15099ms
+*   filled:			15199ms<br>
+
+**old mode** (8x8 scaled sumotoy text,fluide_caps,CENTER x Text):<br>
 *   background transparent:	68623ms
 *   filled:			71090ms
 
+**old mode** (no scale, sumotoy text,fluide_caps,CENTER x Text):<br>
+*   background transparent:	31854ms
+*   filled:			32269ms
+
 This results from 8,10 pixel wide fonts but can be better for big fonts where the optimizer alghorithm has more chances to write lines/rect instead of pixels.<br>
+Another thing to notice it's the minimal gap between scaled and not scaled of the optimized method!<br>
 The major drawback it's the complexity of the code, everithing has a cost unfortunatly, but I hope to get better optimization in the future.<br>
 Do not forget that I will support RLE compressed fonts soon and this will halve the RAM/FLASH needs.
