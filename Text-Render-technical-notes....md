@@ -34,12 +34,12 @@ With this method I can deal easily with font background transparency and font sc
 Here's the first results in speed:<br>
 
 **optimized mode** (8x8 scaled sumotoy text):
-*   background transparent:	22240
-*   filled:			23752<br>
+*   background transparent:	22240ms
+*   filled:			23752ms<br>
 
 **old mode** (8x8 scaled sumotoy text):<br>
-*   background transparent:	68623
-*   filled:			71090
+*   background transparent:	68623ms
+*   filled:			71090ms
 
 This results from 8,10 pixel wide fonts but can be better for big fonts where the optimizer alghorithm has more chances to write lines/rect instead of pixels.<br>
 The major drawback it's the complexity of the code, everithing has a cost unfortunatly, but I hope to get better optimization in the future.<br>
