@@ -1,3 +1,4 @@
+_Fast Text Rendering it's available from 0.70b11!!!_<br>
 The RA8875 comes with internal font, rom font support and it's pretty fast but I decided to include external font support as well, commonly named 'render font'.<br>
 Many LCD/TFT libraries have this ability, most use the 'write pixel' method that consist in decode the char glyph in bits and write sequential stream of pixels (1:pixel on, 0:pixel off) but RA8875 its not the right beast to do that since it's drawPixel (even accellerated) it's slow and screen it's too big.<br>
 The goal its:<br>
