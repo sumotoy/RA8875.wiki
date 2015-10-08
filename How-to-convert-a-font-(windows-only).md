@@ -109,6 +109,7 @@ static const tImage akashi_36_0x21 __PRGMTAG_ = { image_data_akashi_36_0x21, 9};
 `
 ...
 `
+<br>
 static const tChar akashi_36_array[] = {<br>
 <br>
   // character: ' '<br>
