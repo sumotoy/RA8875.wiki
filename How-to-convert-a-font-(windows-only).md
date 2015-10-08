@@ -1,6 +1,7 @@
 From version **0.70b11** (so do not run to convert until it's released!!!) the RA8875 library use a brand new font rendering engine highly optimized for rendering any type of font but for use within library you need to convert first!<br>
-I'm using **lcd-image-converter** http://www.riuson.com/lcd-image-converter/download , you can get the last one beta, download and put in your computer.<br>
-Then you need a special file I provid here, **sumotoy_font.tmpl** , put inside the lcd-image-converter folder.<br>
+ATTENTION! Fonts are copyrighted! Remember to use FREE-LICENSED fonts and do not convert Adobe or whatever that's copyrighted!<br>
+I'm using **lcd-image-converter** http://www.riuson.com/lcd-image-converter/download , you can get the last one beta, download and put in your computer, sorry, only WINDOWS (if you are on mac you can use an emulator).<br>
+Then you need a special file I provide in the library utility folder, **sumotoy_font.tmpl** , put inside the lcd-image-converter folder.<br>
 
 ![screen 1](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/0.jpg)
 
