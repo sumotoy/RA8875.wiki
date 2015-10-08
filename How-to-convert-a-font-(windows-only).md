@@ -58,5 +58,71 @@ So to save the font file for future manipulations select **file->Save as...**
 ![screen 1](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/16.jpg)
 
 It's look long but remember that you DON'T need all steps for every font! This is just the setup, conversion menu has to be set once only so for successive font you just need open font, trim space and convert!
-...continue
- 
+
+Want to see the result?<br>
+`
+/*******************************************************************************
+
+* name: akashi_36
+* family: Akashi
+* size: 36
+* style: Normal
+* --------------------------------------
+* included characters:  !"#$%&'()*+,-./0123456789:;<=>?\x0040ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_abcdefghijklmnopqrstuvwxyz{|}
+* --------------------------------------
+* antialiasing: no
+* type: proportional
+* encoding: latin0
+* unicode bom: no
+*
+* data block size: 8 bit(s), uint8_t
+* RLE compression enabled: no
+* conversion type: Monochrome, Edge 144
+* bits per pixel: 1
+*
+* preprocess:
+*  main scan direction: top_to_bottom
+*  line scan direction: forward
+*  inverse: yes
+* ------------------------------------------------------------------------------
+* Created by a custom template of LCD-Image-Converter for .s.u.m.o.t.o.y. RA8875
+* ------------------------------------------------------------------------------
+*******************************************************************************/
+`
+<br>
+
+
+`#include <stdint.h>`
+<br>
+
+`
+<br>
+static const uint8_t image_data_akashi_36_0x20[60] __PRGMTAG_  = {
+    0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
+};<br>
+static const tImage akashi_36_0x20 __PRGMTAG_ = { image_data_akashi_36_0x20,12};//character: ' ' , height: 40<br>
+<br>
+static const uint8_t image_data_akashi_36_0x21[45] __PRGMTAG_  = {
+    0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x03, 0xe1, 0xf0, 0xf8, 0x7c, 0x3e, 0x1f, 0x0f, 0x87, 0xc3, 0xe1, 0xf0, 0xf8, 0x7c, 0x3e, 0x1f, 0x0f, 0x87, 0xc3, 0xe1, 0xf0, 0xf8, 0x00, 0x00, 0x1f, 0x0f, 0x87, 0xc3, 0xe1, 0xf0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
+};<br>
+static const tImage akashi_36_0x21 __PRGMTAG_ = { image_data_akashi_36_0x21, 9};//character: '!' , height: 40<br>
+`
+...
+`
+static const tChar akashi_36_array[] = {<br>
+<br>
+  // character: ' '<br>
+  {0x20, &akashi_36_0x20},<br>
+
+  // character: '!'<br>
+  {0x21, &akashi_36_0x21},<br>
+`
+...
+`
+<br>
+//num chars, array, width, height, compression<br>
+
+const tFont akashi_36 = { 94, akashi_36_array,0,40,0 };<br>
+`
+
+The new font scheme it's much better than old one, it uses PROGMEM on tiny processors and not in fast ones, also it's just one file.<br> The data organization it's better than many other font file I have seen around, it uses less resources and will be ready for RLE compression soon!
