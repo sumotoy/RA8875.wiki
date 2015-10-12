@@ -1,6 +1,6 @@
 0.70b5 will be the 'gold' release, I expect most bug fixed and all features supported<br>
 <b>RA8875 0.70b5 introduces many new features but also several changes in commands and procedures!</b><br>
-<b>RA8875 0.70b11 introduces even more new features but also several changes in commands and procedures!</b><br>
+<b>RA8875 0.70b11 introduces even more new features but also several changes in a couple of commands!</b><br>
 This is a list of changed stuff and features:<br>
 
 ***
