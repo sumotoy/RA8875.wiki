@@ -22,3 +22,5 @@ Another bug, the *user uploaded chars cannot be sized*. Once upped if you touch 
 Accordly datasheet the hardware limit for RA8875 should be 12Mhz, I'm currently find out that <s>14Mhz</s> 22Mhz it's the top limit but some register cannot be writed at more than 10Mhz!<br>
 The command *DCR_CIRCLE_START has an hardware issue when a SPI over 10Mhz* it's used, the circles result in garbage!<br>
 *Registers TPXH,TPYH,TPXYL cannot be writed at more than 10Mhz* or result in garbage!<br>
+**drawPixel at 8bit bpp give strange results**<br>
+This is a new entry! The RA8875 has internal automatic 16bit to 8bit conversion but only for the setColor! The drawPixel function draw directly a color into RA8875 DRAM but at 8 bit the internal memory it's splitted so injecting a 16bit color data result in a wrong color in some situations. The only (undocumented) workaround I find it's shrink the 16bit data in 8bit and send a single byte as a color information. This is an not well tested workaround so I'm still investigating<br>
