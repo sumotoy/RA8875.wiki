@@ -69,4 +69,3 @@ Before asking, please look at examples!<br>
 Issue free? I'm triyng my best but this chip it's a 1/2 inc nightmare!<br>
 If you find any issue or you have a solution to a problem please let me know and I will include a fix or your fix in the next release together with your name and my thanks!<br>
 Just remember that changes has to be useful to all users, so avoid color defines or too complicated and almost never useful functions.<br>
-<b>0.70b5 it's not out yet, but will be released soon!</b>
