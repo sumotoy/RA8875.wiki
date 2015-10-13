@@ -18,6 +18,8 @@ Now select a font...
 Select basic latin...
 ![screen 5](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/4.jpg)
 
+Note that you can create your range by erasing the font range and double-click on any glyph on the right table, but **it's really important that you provide ALWAYS a space**, once finished your custom range press the button 'Sort' to get a right order in the array will be created.<br>
+
 Font will be displayed, check if all font are rendered, if NOT erased from the bottom the chars that are not displayed (it will use resources for nothing)
 ![screen 6](https://github.com/sumotoy/RA8875/blob/gh-pages/images/font_conv/5.jpg)
 Note that selecting BIG fonts will use a lot of resources! You better choose only the chars you really need if you can!
