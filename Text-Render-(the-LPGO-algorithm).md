@@ -26,7 +26,7 @@ This can be the best method, maybe not for small font size but for big ones can 
 The main advantage it's the amazing quality with font scaling and the fast rendering for big sizes, with this method the font became most similar to a vector font than a bitmap, but drawback it's on small sizes where the advantages vanish in slow render.<br>
 Maybe in a future...<br>
 
-### My current approach [abandoned]
+### One of the last approach [abandoned]
 The first rule to get speed is write as less single pixels it's possible and since RA8875 it's extremely fast to write geometrics like filled rects, my first optimizing trick it's write only pixels are ON.<br>
 The second trick it's an algoritm that scans glyph data for concurrent pixels (in blocks of 8,16,24,32,40,48,etc. depends of the glyph width) and write an hardware accellerated line if pixels are ON, move the cursor if are OFF and write the remain pixels with singlePixel draw.<br>
 If the text has background, before all I calculate text area and fill with rectangle.<br>
@@ -54,7 +54,7 @@ Another thing to notice it's the minimal gap between scaled and not scaled of th
 The major drawback it's the complexity of the code, everithing has a cost unfortunatly, but I hope to get better optimization in the future.<br>
 Do not forget that I will support RLE compressed fonts soon and this will halve the RAM/FLASH needs.
 
-### The very last one
+### The very last one (LPGO)
 The last approach was not completely bad but has 2 big issues:<br>
 a) using chunks of 8,16,.. pixels was a good idea but has really works only when font w it's divisible by chunk size, otherwise they go offsetted and the optimization it's not so effective.<br>
 b) dealing with chunks results a messy code.<br>
