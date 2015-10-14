@@ -59,4 +59,5 @@ The last approach was not completely bad but has 2 big issues:<br>
 a) using chunks of 8,16,.. pixels was a good idea but has really works only when font w it's divisible by chunk size, otherwise they go offsetted and the optimization it's not so effective.<br>
 b) dealing with chunks results a messy code.<br>
 The new approach save the entire line in a buffer and I use a checksum to identify on the fly blank or filled lines, the rest it's analyzed to see in there's chunks of concurrent pixels.<br>
-This method result in less messy aand faster code, also I have the advantage to concentrate the optimizing on a single line so it's possible (in the future) use different optimizations like pattern recognizing (a little bit of this it's actually in the code) or whatever.
+This method result in less messy and faster code.<br>
+Here's a picture that explain how optimization work:<br>
