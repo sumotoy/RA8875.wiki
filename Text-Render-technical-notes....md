@@ -67,3 +67,4 @@ You notice that very few calls are needed to write the entire char since rects a
 In this way char is transparent but what happen if I need a solid background? Easy, the library knows exact the w,h of the char and draws a solid rect before that it's blazing fast since it's a single hardware accellerated command!<br>
 I'm using exclusively fillRect here but my library falls automatically to drawLine if the hight of the rect is 1 (and even this command it's hardware accellerated).<br><br>
 Here's in comparison an old school pix drawing, many libraries use this tecnique, it write every pixel (no matter if they use lines or pix stream) so even blank pix are painted.
+![oldlofr](https://github.com/sumotoy/RA8875/blob/gh-pages/images/olds.jpg)
