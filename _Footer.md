@@ -1,0 +1,1 @@
+LPGO font render accelleration has been developed by sumotoy and licensed with GNU v3 in september 2015, name and trademarks are owned by sumotoy.
