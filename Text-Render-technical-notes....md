@@ -61,3 +61,5 @@ b) dealing with chunks results a messy code.<br>
 The new approach save the entire line in a buffer and I use a checksum to identify on the fly blank or filled lines, the rest it's analyzed to see in there's chunks of concurrent pixels.<br>
 This method result in less messy and faster code.<br>
 Here's a picture that explain how optimization work:<br>
+
+![lofr](https://github.com/sumotoy/RA8875/blob/gh-pages/images/lofr.jpg)
