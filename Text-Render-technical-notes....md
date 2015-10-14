@@ -59,8 +59,8 @@ The last approach was not completely bad but has 2 big issues:<br>
 a) using chunks of 8,16,.. pixels was a good idea but has really works only when font w it's divisible by chunk size, otherwise they go offsetted and the optimization it's not so effective.<br>
 b) dealing with chunks results a messy code.<br>
 The new approach save the entire line in a buffer and I use a checksum to identify on the fly blank or filled lines, the rest it's analyzed to see in there's chunks of concurrent pixels.<br>
-This method result in less messy and faster code.<br>
-Here's a picture that explain how optimization work:<br>
+This method result in less messy and faster code, I've called this **Line Pixel Grouping Optimization** (**LPGO**)<br>
+Here's a picture that explain how LPGO work:<br>
 
 ![lofr](https://github.com/sumotoy/RA8875/blob/gh-pages/images/lofr.jpg)
 You notice that very few calls are needed to write the entire char since rects are hardware accellerated in RA8875 and I'm actually draw only ON pixels, the blank ones are used just to increment x,y cursor!<br>
