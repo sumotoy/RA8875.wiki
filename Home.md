@@ -30,14 +30,13 @@ Here's a list of Pros and Cons that will help you to decide if this if what you 
 * Communication can be slow! remember that it's hardware accellerated so this doesn't mean slow display.
 * No Arc drawing macro! RAiO forget this, too bad...
 * Weird FLASH SPI chip access, you need to program the optional flash chip before solder it!
-* At 800x480, 65K color --> NO Layer support (ok, it's a hardware limitation, you can still using it at 8 bit).
-* Faster with 8/16 bit instead SPI? Don't expect too much!
-* Hardware Accellerated --> Closed Procedures!
+* At 800x480, 65K color --> limited Layer support (you can still using it at 8 bit).
 * No continuous command-data streaming, you need to trigger CS after every command.
-* No image-buffer support (at list I cannot find one), it uses chip internal image-buffer and write at pixel level big screen it's extremely slow so not usable for frame buffering or video, loading images from SD card, etc.
+* No image-buffer support (at list I cannot find one), it uses chip internal image-buffer and write at pixel level big screen it's extremely slow so not usable for frame buffering or video, loading images from SD card, etc., maybe can be solved by using 16 bit mode instead SPI.
 * Works in SPImode3 so it's prone to create problems with other SPI devices non SPImode3 on the same line.
 * Has internal pullup in MISO output! You are forced to add some external stuff for share SPI with other devices.
 * The SPI lines are generally weak, very noisy sensitives, pay big attention to wires lenght, etc.
+* The RA8875 has tons of hardware bugs, I spent a lot of time going around.
 
 
 #### About RA8875 chip
