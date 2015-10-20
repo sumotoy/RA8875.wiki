@@ -5,44 +5,6 @@ This is a list of changed stuff and features:<br>
 
 ***
 
-## The Changes (and adds on) 0.70b5:
-- Massive changes at the **TouchScreen routines**, now capacitive and resistive can use ISR or digitalRead with maximum flexibility so you can switch easily display without have to write again a lot of code.
-- **User external Fonts now integrated with the text commands** of the RA8875. You can now use print,write,setCursor,getCursor,setFontScale,setInterline,setFontColor with external user defined fonts and select an external font has been integrated in setFont command (see examples). User extenal fonts can benefit of the new setCursor(x,y,CENTER) and setCursor(CENTER,CENTER) and println commands!
-- **Removed INT pin from instances**, this has been necessary since there's a new routine that handle INT attachment of the RA8875 that can used for many purposes, watch examples and wiki so see the changes in the instances.
-- Most examples has been changed to reflect new commands.
-- Added **drawLineAngle** in 2 forms, now create round Gauges was never so easy (see example)
-- Added **drawQuad** and **fillQuad** to create quadrilaters (filled or not), a must have for 3D.
-- Added **drawPolygon** to create polygons from 3 vertices to circles with rotation.
-- Added **drawArc**, a very complex command that can create nice looking Gauges in a snap.
-- Added **drawMesh** for create points of meshes.
-- **Changed userSettings**, now easier.
-- drawCircle **x0,y0** can use **CENTER**.
-- fillCircle **x0,y0** can use **CENTER**.
-- drawPolygon **cx,cy** can use **CENTER**.
-- drawEllipse **xCenter,yCenter** can use **CENTER**.
-- fillEllipse **xCenter,yCenter** can use **CENTER**.
-- drawCurve **xCenter,yCenter** can use **CENTER**.
-- fillCurve **xCenter,yCenter** can use **CENTER**.
-- width() and height() now have an extra parameter, width(**true**),height(**true**) will return the _absolute value regardless rotation_.
-
-***
-
-## Bugs Fixed (so far):
-- Fixed resitive TouchScreen bug (hardware related) that get stuck in several situations.
-- Fixed SD pixel streaming to read images from SD card (see example).
-- Fixed a tiny problem with brightness (now take count of the system speed).
-- An hardware limitation of the RA8875 cannot track the font colors, the library fixed this limitation.
-- The library take care of tracking cursor position without expensive SPI calls to the chip.
-- Library now handle SPI calls well over limit of the RA8875 without drawbacks, a slowDown SPI routine will automatically slow down and rise up SPI speed as needed to ensure the faster SPI communication and together SPI transaction will ensure the max compatibility with other SPI devices.
-- Fixed drawCurve and fillCurve issues when rotating.
-- Fixed Font ROM issues, finally working. Added an example with ER3304_1 and ER3303_1.
-- Fixed prinln for EXT fonts.
-- Fixed INT font precise positioning plus support for variable width font.
-- Fixed several issues with EXT Font rom parameters, now functions related works ONLY when EXT rom active.
-- Fixed an issue with showUserChar and font scaling.
-- Fixed a tiny issue with CGRAM fonts.
-- Fixed a bug with ROM Fonts, there's no interline stored so I correctly handle new line as it should.
-
 ## The Changes (and adds on) 0.70b11:
 - New optimized User Font Rendering engine, over 20 times faster.
 - Added template & stepByStep wiki for converting fonts with lcd-image-converter.
