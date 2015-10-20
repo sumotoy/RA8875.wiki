@@ -70,12 +70,11 @@ Here's in comparison an old school pix drawing, many libraries use this tecnique
 ![oldlofr](https://github.com/sumotoy/RA8875/blob/gh-pages/images/olds.jpg)<br>
 
 ## Speed Test
-Screen Size: 800x480
-Font: akashi_36
-Color: WHITE (background transparent)
-Font Scale: 3
-Text: SUMOTOY
-
+Screen Size: 800x480<br>
+Font: akashi_36<br>
+Color: WHITE (background transparent)<br>
+Font Scale: 3<br>
+Text: SUMOTOY<br>
 
 ***
 Arduino UNO<br>
