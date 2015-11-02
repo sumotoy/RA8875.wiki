@@ -135,4 +135,16 @@ static const tChar akashi_36_array[] = {<br>
 const tFont akashi_36 = { 94, akashi_36_array,0,40,0 };<br>
 `
 
+***
+**The 'space' char, an important note!**<br>
+The library render font as sequence of bytes but the 'space' char it's an exception since I use only it's 'width' parameter, this speed up a bit rendering but it's also possible modify easily the space with. Inside your font.c check for this line:<br>
+`
+static const tImage aerial_22_0x20 __PRGMTAG_ = { image_data_aerial_22_0x20,
+    21, 58};//character: ' ' , height: 22, (charW,total bytes)
+`
+You can modify the 'space' with by changing 21 to wharever you like!<br>
+
+
+***
+
 The new font scheme it's much better than old one, it uses PROGMEM on tiny processors and not in fast ones, also it's just one file.<br> The data organization it's better than many other font file I have seen around, it uses less resources and will be ready for RLE compression soon!
