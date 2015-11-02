@@ -141,8 +141,8 @@ The library render font as sequence of bytes but the 'space' char it's an except
 `
 static const tImage aerial_22_0x20 __PRGMTAG_ = { image_data_aerial_22_0x20,
     21, 58};//character: ' ' , height: 22, (charW,total bytes)
-`
-You can modify the 'space' with by changing 21 to wharever you like!<br>
+`<br>
+Space in every font it's code 0x20.You can modify the 'space' with by changing 21 to wharever you like!<br>
 
 
 ***
