@@ -137,12 +137,12 @@ const tFont akashi_36 = { 94, akashi_36_array,0,40,0 };<br>
 
 ***
 **The 'space' char, an important note!**<br>
-The library render font as sequence of bytes but the 'space' char it's an exception since I use only it's 'width' parameter, this speed up a bit rendering but it's also possible modify easily the space with. Inside your font.c check for this line:<br>
+The library render font as sequence of bytes but the 'space' char it's an exception since I use only it's 'width' parameter, this speed up a bit rendering but it's also possible modify easily the space with, Space in every font it's code 0x20. Inside your font.c check for this line:<br>
 `
 static const tImage aerial_22_0x20 __PRGMTAG_ = { image_data_aerial_22_0x20,
     21, 58};//character: ' ' , height: 22, (charW,total bytes)
 `<br>
-Space in every font it's code 0x20.You can modify the 'space' with by changing 21 to wharever you like!<br>
+You can modify the 'space' with by changing 21 to wharever you like!Please note that ONLY space has this exception, any other char needs glyph data for render!<br>
 
 
 ***
