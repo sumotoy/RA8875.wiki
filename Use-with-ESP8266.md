@@ -2,9 +2,9 @@ I'm working hard to have the whole library working on ESP8266, unfortunatly ther
 Actually this library don't work with ES8266, it compile but NOT WORK!<br>
 Anyway, here's the connections:<br>
 
-  - MOSI:      D7 (13)
-  - MISO:      D6 (12)
-  - SCK:       D5 (14)
-  - CS_DISP    D0 (16)
-  - SDA:       D2 (4)
-  - SCL:       D1 (3)
+  - MOSI:--------->D7 (gpio 13)
+  - MISO:--------->D6 (gpio 12)
+  - SCK:---------->D5 (gpio 14)
+  - CS_DISP:--->D0 (gpio 16)
+  - SDA:---------->D2 (gpio 4)
+  - SCL:---------->D1 (gpio 3)
