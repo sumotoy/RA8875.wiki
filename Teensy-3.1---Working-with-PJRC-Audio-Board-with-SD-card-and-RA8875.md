@@ -67,8 +67,6 @@ AudioControlSGTL5000       audioShield;
 ```
 void setup() {
 
-  SPI.setMOSI(7);  // Audio shield has MOSI on pin 7
-  SPI.setSCK(14);  // Audio shield has SCK on pin 14
   tft.begin(RA8875_480x272);//or RA8875_800x480
   //setting alternative pin will automatically inform SPI library to use the alternative
   //pin with other library as well! So add the other SPI library after this one.
