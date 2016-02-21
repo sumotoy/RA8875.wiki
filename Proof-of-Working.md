@@ -203,3 +203,33 @@ On this one the SPI code it's not optimized and looks quite slow!<br>
 
 
 ***
+
+* Processor: **Particle Spark** - SPI normal, no _FASTSSPORT
+* Display: **Eastrising 800x480 7"** with Capacitive Screen<br>
+* Code: **0.70b11p9 spark version** (https://github.com/sumotoy/spark_ra8875)<br>
+* Example: **Benchmarks.ino**<br><br>
+
+
+[![SPI standard](https://i.ytimg.com/vi/yZlfk1MpJsQ/1.jpg)]
+
+<table>
+<tr><td><center>Benchmark</center></td><td></td></tr>
+<tr><td><b>Operation</b></td><td><b>ms</b></td></tr>
+<tr><td>Screen fill</td><td>98</td></tr>
+<tr><td>Test Pixel</td><td>46</td></tr>
+<tr><td>Test Pixels</td><td>30346</td></tr>
+<tr><td>Text</td><td>4197</td></tr>
+<tr><td>Lines</td><td>24148</td></tr>
+<tr><td>Horiz/Vert Lines</td><td>27476</td></tr>
+<tr><td>Rectangles (outline)</td><td>13965</td></tr>
+<tr><td>Rectangles (filled)</td><td>13979</td></tr>    
+<tr><td>Circles (filled)</td><td>92265</td></tr>
+<tr><td>Circles (outline)</td><td>84499</td></tr>
+<tr><td>Triangles (outline)</td><td>5042</td></tr>
+<tr><td>Triangles (filled)</td><td>13729</td></tr>
+<tr><td>Rounded rects (outline)</td><td>99387</td></tr>
+<tr><td>Rounded rects (filled)</td><td>82428</td></tr>
+</table>
+
+***
+
